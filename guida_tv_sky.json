@@ -4,46 +4,6 @@
         "categoria": "Digitale Terrestre",
         "programmi": [
             {
-                "ora": "07:08",
-                "titolo": "Che Tempo Fa",
-                "descrizione": "L'appuntamento con le previsioni del tempo gestito dall'Aeronautica militare."
-            },
-            {
-                "ora": "08:00",
-                "titolo": "TG1",
-                "descrizione": "TG1"
-            },
-            {
-                "ora": "08:28",
-                "titolo": "Che Tempo Fa",
-                "descrizione": "L'appuntamento con le previsioni del tempo gestito dall'Aeronautica militare."
-            },
-            {
-                "ora": "08:35",
-                "titolo": "UnoMattina",
-                "descrizione": "Il programma della mattina di Rai1 che racconta l'attualità italiana ed estera celebra quest'anno il quarantesimo anniversario della sua nascita. Cronaca, politica, cultura, spettacolo, medicina, economia, senza tralasciare l'approfondimento degli argomenti dell'agenda sociale, reportage e speciali. Conducono Massimiliano Ossini e Daniela Ferolla."
-            },
-            {
-                "ora": "08:55",
-                "titolo": "Rai Parlamento Telegiornale",
-                "descrizione": "Panoramica quotidiana sulle sedute di Camera e Senato. Un'agenda sull'attività parlamentare del giorno."
-            },
-            {
-                "ora": "09:00",
-                "titolo": "TG 1 L.I.S.",
-                "descrizione": "TG 1 L.I.S."
-            },
-            {
-                "ora": "09:03",
-                "titolo": "UnoMattina",
-                "descrizione": "Il programma della mattina di Rai1 che racconta l'attualità italiana ed estera celebra quest'anno il quarantesimo anniversario della sua nascita. Cronaca, politica, cultura, spettacolo, medicina, economia, senza tralasciare l'approfondimento degli argomenti dell'agenda sociale, reportage e speciali. Conducono Massimiliano Ossini e Daniela Ferolla."
-            },
-            {
-                "ora": "09:40",
-                "titolo": "Linea Verde Meteo Verde",
-                "descrizione": "Aggiornamento alle previsioni meteo del weekend"
-            },
-            {
                 "ora": "09:42",
                 "titolo": "UnoMattina",
                 "descrizione": "Il programma della mattina di Rai1 che racconta l'attualità italiana ed estera celebra quest'anno il quarantesimo anniversario della sua nascita. Cronaca, politica, cultura, spettacolo, medicina, economia, senza tralasciare l'approfondimento degli argomenti dell'agenda sociale, reportage e speciali. Conducono Massimiliano Ossini e Daniela Ferolla."
@@ -62,24 +22,54 @@
                 "ora": "13:30",
                 "titolo": "TG 1",
                 "descrizione": "TELEGIORNALE"
+            },
+            {
+                "ora": "14:05",
+                "titolo": "La Volta Buona",
+                "descrizione": "Interviste faccia a faccia, spettacolo, musica, tv, cinema, letteratura e attualità, ogni giorno in diretta con Caterina Balivo e i suoi ospiti."
+            },
+            {
+                "ora": "16:00",
+                "titolo": "Il paradiso delle signore",
+                "descrizione": "Le storie, gli amori, le speranze e le delusioni che ruotano attorno al primo grande magazzino per signore nella Milano a cavallo tra gli anni Cinquanta e Sessanta."
+            },
+            {
+                "ora": "16:45",
+                "titolo": "TG 1",
+                "descrizione": "TG 1"
+            },
+            {
+                "ora": "16:55",
+                "titolo": "Vita In Diretta",
+                "descrizione": "Alberto Matano conduce il programma di attualità, cronaca e spettacolo del pomeriggio di Rai 1. Collegamenti in diretta con inviati sul territorio, esperti e ospiti in studio per gli approfondimenti sui temi quotidiani di cronaca, attualità e spettacolo."
+            },
+            {
+                "ora": "18:40",
+                "titolo": "L'Eredità",
+                "descrizione": "Il game show di Rai Uno in cui 7 concorrenti si sfidano in diverse prove ad eliminazione, fino ad arrivare alla fase finale del gioco, l'imperdibile Ghigliottina."
+            },
+            {
+                "ora": "20:00",
+                "titolo": "TG 1",
+                "descrizione": "TELEGIORNALE"
+            },
+            {
+                "ora": "20:30",
+                "titolo": "Cinque Minuti",
+                "descrizione": "Bruno Vespa racconta l'Italia e il mondo attraverso interviste a personaggi della politica interna e internazionale, del mondo artistico, culturale e dello spettacolo per approfondire le notizie giorno per giorno."
+            },
+            {
+                "ora": "20:35",
+                "titolo": "Affari Tuoi",
+                "descrizione": "Stefano De Martino conduce \"Affari tuoi\": 20 concorrenti, uno per regione d'Italia, sfidano la fortuna e il \"Dottore\" per trovare il pacco contenente 300.000 euro."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Rai 2",
         "categoria": "Digitale Terrestre",
         "programmi": [
-            {
-                "ora": "07:55",
-                "titolo": "Baywatch",
-                "descrizione": "Il tenente Mitch Buchannon è il caposquadra dei bagnini delle spiagge di Emerald Bay, in Florida, assieme alle due fidate colleghe Stephanie Holden e C.J. Parker. Essendo rimasti liberi tre posti vengono indette delle selezioni, che vengono vinte dal borioso ex campione olimpico di nuoto Matt Brody, dall'intelligente Summer Quinn e dall'imbranato esperto di informatica Ronnie (al suo terzo tentativo e innamorato di C.J.). Nel frattempo giunge ad Emerald Bay la nuova proprietaria dell'esclusivo Huntley Club, Victoria Leeds, su cui pendono delle voci riguardo il fatto che sia a capo del traffico di una pericolosissima droga chiamata \"Flakka\"."
-            },
-            {
-                "ora": "08:30",
-                "titolo": "TG2",
-                "descrizione": "TG2"
-            },
             {
                 "ora": "08:45",
                 "titolo": "Radio2 Social Club",
@@ -129,19 +119,24 @@
                 "ora": "14:00",
                 "titolo": "2 Di Picche",
                 "descrizione": "Una lettura critica delle notizie di attualità, della politica, dell'economia, della società e dei fenomeni culturali e sociali che incidono sul dibattito pubblico."
+            },
+            {
+                "ora": "14:05",
+                "titolo": "Ore 14",
+                "descrizione": "Un faro acceso sui principali avvenimenti del giorno di cronaca ed attualità, raccontati con collegamenti in diretta dai luoghi dove i fatti sono avvenuti e commentati da autorevoli opinionisti."
+            },
+            {
+                "ora": "15:30",
+                "titolo": "BellaMa'",
+                "descrizione": "20 concorrenti, equamente divisi tra Generazione Z (18 - 25 anni) e Boomer (oltre i 55 anni) intervistano gli ospiti, animano i talk sull'attualità e si confrontano a colpi di reel e gare di ballo e canto.."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Rai 3",
         "categoria": "Digitale Terrestre",
         "programmi": [
-            {
-                "ora": "07:30",
-                "titolo": "TGR Buongiorno Regione",
-                "descrizione": "A cura delle redazioni regionali della TGR"
-            },
             {
                 "ora": "08:00",
                 "titolo": "Agorà",
@@ -196,29 +191,19 @@
                 "ora": "14:20",
                 "titolo": "TG3",
                 "descrizione": "TG3"
+            },
+            {
+                "ora": "14:49",
+                "titolo": "Meteo 3",
+                "descrizione": "Meteo 3"
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Rai 4",
         "categoria": "Digitale Terrestre",
         "programmi": [
-            {
-                "ora": "07:40",
-                "titolo": "Squadra Speciale Cobra 11",
-                "descrizione": "Squadra Speciale Cobra 11 è una serie televisiva tedesca creata da Claude Cueni, prodotta dal 1995 e trasmessa dal 12 marzo 1996 dalla rete televisiva tedesca RTL. In Italia la serie è trasmessa dal 1º gennaio 1998 su Rai 2."
-            },
-            {
-                "ora": "08:28",
-                "titolo": "Anica Appuntamento Al Cinema",
-                "descrizione": "Rubrica per la promozione della cultura cinematografica in Italia."
-            },
-            {
-                "ora": "08:30",
-                "titolo": "Delitti in Paradiso",
-                "descrizione": "La serie si svolge nella splendida cornice di una piccola isola caraibica, Saint-Marie, dove il poliziotto Richard Poole, britannico doc, viene inviato per risolvere un misterioso omicidio.Poole si ritrova in una fatiscente stazione di polizia a lavorare con una nuova partner, la brillante Camille Bordey, in un ambiente totalmente diverso da tutto ciò a cui lui è abituato. Lui è un tipo da giacca, cravatta e mocassini... in spiaggia. Nonostante ciò, pur essendo assolutamente un pesce fuor d'acqua in questo paradiso terrestre, si dimostrerà all’altezza di risolvere ogni caso che si presenterà di episodio in episodio."
-            },
             {
                 "ora": "09:33",
                 "titolo": "Delitti in Paradiso",
@@ -263,29 +248,29 @@
                 "ora": "16:02",
                 "titolo": "70 X 70 - Vol. 2",
                 "descrizione": "Il Presidente della Repubblica Sandro Pertini è rimasto nel cuore di tutti anche per la sua straordinaria umanità: il 3 gennaio 1983 partecipò a una puntata de Il Processo del Lunedì, restando collegato ben oltre il tempo previsto."
+            },
+            {
+                "ora": "16:06",
+                "titolo": "70 X 70 - Vol. 2",
+                "descrizione": "L'11 luglio 1982 è una data che chiunque l'abbia vissuta ricorda, un giorno in cui milioni di italiani si sono riuniti davanti alla TV per assistere alla storica vittoria del Mondiale di Spagna. Riaccendiamo la TV proprio in quella data!"
+            },
+            {
+                "ora": "16:15",
+                "titolo": "Squadra Speciale Cobra 11",
+                "descrizione": "Squadra Speciale Cobra 11 è una serie televisiva tedesca creata da Claude Cueni, prodotta dal 1995 e trasmessa dal 12 marzo 1996 dalla rete televisiva tedesca RTL. In Italia la serie è trasmessa dal 1º gennaio 1998 su Rai 2."
+            },
+            {
+                "ora": "17:03",
+                "titolo": "Squadra Speciale Cobra 11",
+                "descrizione": "Squadra Speciale Cobra 11 è una serie televisiva tedesca creata da Claude Cueni, prodotta dal 1995 e trasmessa dal 12 marzo 1996 dalla rete televisiva tedesca RTL. In Italia la serie è trasmessa dal 1º gennaio 1998 su Rai 2."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Rai 5",
         "categoria": "Digitale Terrestre",
         "programmi": [
-            {
-                "ora": "07:39",
-                "titolo": "Il Mondo Con Gli Occhi Di Overland - Filippine: Mare Che Unisce, Terra Che Racconta - 25",
-                "descrizione": "Il viaggio nelle isole delle Filippine prosegue con tappe significative. A Malapascua, Filippo si immerge per osservare gli squali volpe e incontra artigiani che costruiscono barche tradizionali. A Siquijor, nota per le sue leggende magiche, esplora la tensione tra tradizione e turismo, partecipando a un antico rito di purificazione. A Luzon, entra nelle miniere d'oro illegali, documentando le dure condizioni di lavoro. Infine, visita le risaie terrazzate di Banau, dove famiglie locali vivono secondo antiche tradizioni e custodiscono la memoria della Seconda guerra mondiale."
-            },
-            {
-                "ora": "08:32",
-                "titolo": "Evolution - Il Viaggio Di Darwin Puntata",
-                "descrizione": "Evolution - Il viaggio di Darwin Puntata 62 - RUBRICA - In questa puntata \"Viaggi Nelle Terre Del Nord Ep.01: Finlandia, il popolo della foresta\" e \"La Caccia - Ep.07: Predatori in pericolo\" - 2026 ITA"
-            },
-            {
-                "ora": "08:36",
-                "titolo": "Viaggi Nelle Terre Del Nord",
-                "descrizione": "La Finlandia è un paese di transizione geografica e culturale tra la Russia e la Scandinavia, ma allo stesso tempo con un'identità molto distinta. L'identità finlandese è nata in questi paesaggi di una bellezza unica."
-            },
             {
                 "ora": "09:28",
                 "titolo": "La caccia (Doc)",
@@ -330,24 +315,29 @@
                 "ora": "16:49",
                 "titolo": "L'Altro Spazio. Viaggio Nelle Aree Interne D'Italia",
                 "descrizione": "Un viaggio attraverso le aree interne dell'Italia per ritrovare le tradizioni, l'antico sapere, e le usanze formatesi lungo la storia millenaria del nostro Paese, che ne costituiscono il vero DNA."
+            },
+            {
+                "ora": "17:49",
+                "titolo": "La Biennale Di Venezia: Il Cinema Al Tempo Del Covid",
+                "descrizione": "Diario filmato da Andrea Segre sul dietro le quinte dell'edizione 2020 della Mostra del Cinema, svoltasi con le limitazioni dei protocolli di sicurezza dovuti alla pandemia da Covid-19. - di Andrea Segre con Aurora Rossetti, Pietro Carosio 2021 ITA"
+            },
+            {
+                "ora": "18:35",
+                "titolo": "Little Satchmo, La Figlia Segreta Di Louis Armstrong",
+                "descrizione": "La storia commovente e delicata di Sharon Preston-Folta, figlia segreta del leggendario trombettista jazz Louis Armstrong, nata da una lunga relazione extraconiugale tra il musicista e la ballerina Lucille \"Sweets\" Preston."
+            },
+            {
+                "ora": "19:31",
+                "titolo": "Rai News Giorno",
+                "descrizione": "NOTIZIARIO - Cronaca, politica, economia, cultura, spettacolo e sport dall'Italia e dal mondo. I fatti del giorno in tre minuti a cura di Rai News, il canale all news della Rai.. - 2026 ITA"
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Rete 4",
         "categoria": "Digitale Terrestre",
         "programmi": [
-            {
-                "ora": "07:25",
-                "titolo": "La promessa",
-                "descrizione": "Cordoba, 1913. Mentre la Spagna è devastata da alcuni conflitti, c'è un luogo in cui, almeno in apparenza, regna la pace: è il Palazzo La Promesa, nella valle di Los Pedroches, di proprietà dei Marchesi di Lujan. E' proprio qui che Jana si fa assumere come cameriera per scoprire la verità sull'omicidio di sua madre e di suo fratello. La situazione si complica quando Jana si innamora di uno dei figli dei ricchi marchesi, Manuel. Con Jordi Coll (Il Segreto)."
-            },
-            {
-                "ora": "07:59",
-                "titolo": "La forza di una donna",
-                "descrizione": "La storia di madre Bahar, che porta nel cuore il peso e l'amore di due figli, con entusiasmo. Bahar, abbandonata dalla madre all'età di otto anni, ha poi perso la nonna e il padre. Quando pensa di essere completamente sola, incontra Sarp, che ama con delicatezza."
-            },
             {
                 "ora": "10:54",
                 "titolo": "Segreti di famiglia\",\"prima\":true,\"description\":\"La vita del rispettato procuratore Ilgaz Kaya, che ha appreso dal padre poliziotto valori come l'onestà e l'onore, si intreccia con quella di un'avvocata un pò spregiudicata, Ceylin Erguvan, che non si ferma davanti a nulla ed è avversa alle regole. Ma la verità non è mai bianca o nera, e uniranno le loro forze per risolvere un complicato caso di omicidio.\",\"durata\":54,\"genre\":\"Famiglia Dramma\",\"category\":\"Serie TV\",\"image\":\"https://image.tmdb.org/t/p/w300/foOao20RcWsCJOkNNA5xway8Sfq.jpg\",\"episode_number\":33,\"series_number\":3,\"ac\":[{\"n\":\"Kaan Urgancıoğlu\",\"i\":\"oWYb9CAkBLh0ojzsO3OySduVjpM.jpg\",\"c\":\"Ilgaz Kaya\",\"u\":\"t\"},{\"n\":\"Pınar Deniz\",\"i\":\"zZj5nq9dP3otwFBmEgvSHiBaNqO.jpg\",\"c\":\"Ceylin Erguvan\",\"u\":\"t\"},{\"n\":\"Uğur Polat\",\"i\":\"gjlBUlvNtdtevadu1CI5F8sJNhs.jpg\",\"c\":\"Yekta Tilmen\",\"u\":\"t\"},{\"n\":\"Zeyno Eracar\",\"i\":\"iq5YvCCM7mZPYCq6CSdspXAMe5a.jpg\",\"c\":\"Gül Erguvan\",\"u\":\"t\"},{\"n\":\"Uğur Aslan\",\"i\":\"kcTO3E60pdG2ofCkfPkI809IebE.jpg\",\"c\":\"Eren Duman\",\"u\":\"t\"},{\"n\":\"Arda Anarat\",\"i\":\"mKyFub7hO45PDHVYXpW2JkYeyNF.jpg\",\"c\":\"Çınar Kaya\",\"u\":\"t\"},{\"n\":\"Zeynep Atılgan\",\"i\":\"psBTBD2ewcU0XufZ5o395ikkNJe.jpg\",\"c\":\"Parla Yılmaz\",\"u\":\"t\"},{\"n\":\"Pınar Çağlar Gençtürk\",\"i\":\"iMSnVDGstCuVjwfvEv1EzinbejB.jpg\",\"c\":\"Aylin Erguvan Yılmaz\",\"u\":\"t\"},{\"n\":\"Cezmi Baskın\",\"i\":\"7eAM8mhkj1qbX8LISmwdIhALiZr.jpg\",\"c\":\"Merdan Kaya\",\"u\":\"t\"},{\"n\":\"Nilgün Türksever\",\"i\":\"6jA6qNFZqyw9DNSlcaZnwJpvFCy.jpg\",\"c\":\"Laçin Tilmen\",\"u\":\"t\"}],\"director\":\"Ali Bilgin\",\"bk\":\"https://image.tmdb.org/t/p/w780/fCwZOi3cTEOi2UkhjJNbFQnl4IW.jpg\",\"inizio\":\"2026-12-16T07:56:00.000Z\",\"fine\":\"2026-12-16T08:50:00.000Z\",\"rating\":\"4,33\",\"condividi\":\"$undefined\",\"year\":\"2023\",\"pr\":\"Turchia\"},{\"id\":\"aIA26rmZjUyO\",\"title\":\"Tempesta d'amore\",\"prima\":true,\"description\":\"Tempesta d'amore (Sturm der Liebe) è una soap opera tedesca trasmessa dal 26 settembre 2005 sull'emittente nazionale Das Erste e creata da Bea Schimdt.\",\"durata\":64,\"genre\":\"Dramma Soap\",\"category\":\"Serie TV\",\"image\":\"https://img-guidatv.org/serie/5e78d819ce1e246c511cb68d_p_3_rs_300.jpg\",\"episode_number\":60,\"series_number\":22,\"ac\":[{\"n\":\"Dirk Galuba\",\"i\":\"yYjGRTKpBW2XHaBfoA8ilJtmXDq.jpg\",\"c\":\"Werner Saalfeld\",\"u\":\"t\"},{\"n\":\"Sepp Schauer\",\"i\":\"9uULTWVv1p4CR5LUfIvt2lo0HP3.jpg\",\"c\":\"Alfons Sonnbichler\",\"u\":\"t\"},{\"n\":\"Antje Hagen\",\"i\":\"8r3c92gsghsNFlf40GUMuCIGIb9.jpg\",\"c\":\"Hildegard Sonnbichler\",\"u\":\"t\"},{\"n\":\"Erich Altenkopf\",\"i\":\"nMDLJZbcllPQggIFes4PnKkkU1B.jpg\",\"c\":\"Michael Niederbühl\",\"u\":\"t\"},{\"n\":\"Dieter Bach\",\"i\":\"njFl1thZDLxqV9iuRcjB4dBPOi8.jpg\",\"c\":\"Christoph Saalfeld\",\"u\":\"t\"},{\"n\":\"Soluna-Delta Kokol\",\"i\":\"70vE88bOCcbYDSuYrG8Xb8GLIDa.jpg\",\"c\":\"Ana Alves\",\"u\":\"t\"},{\"n\":\"Robin Schick\",\"i\":\"nahIRf8mVFm4racNbj3pQe4MmqR.jpg\",\"c\":\"Philipp Brandes\",\"u\":\"t\"},{\"n\":\"Martin Walde\",\"i\":\"AoC1CQRtyYf0UG5wocxyUNtvCOj.jpg\",\"c\":\"Vincent Ritter\",\"u\":\"t\"},{\"n\":\"Sven Waasner\",\"i\":\"wjosfX2GuJFInKpXWu0oFypBNqH.jpg\",\"c\":\"Erik Vogt\",\"u\":\"t\"},{\"n\":\"Tanja Lanäus\",\"i\":\"rHnGT7gzB6fZvHy9c8txq2HMJmp.jpg\",\"c\":\"Yvonne Klee\",\"u\":\"t\"}],\"director\":\"ND\",\"bk\":\"https://img-guidatv.org/serie/5e78d819ce1e246c511cb68d_b_5_rs_600.jpg\",\"inizio\":\"2026-12-16T08:50:00.000Z\",\"fine\":\"2026-12-16T09:54:00.000Z\",\"rating\":\"4,5\",\"condividi\":\"$undefined\",\"year\":\"2005\",\"pr\":\"Germania\"},{\"id\":\"QAWhuxWJwo7e\",\"title\":\"Programmazione da definire",
@@ -397,19 +387,24 @@
                 "ora": "19:32",
                 "titolo": "10 minuti",
                 "descrizione": "10 minuti focalizzati sui fatti principali della giornata, con interviste e dibattiti sui temi piu' rilevanti di attualita'."
+            },
+            {
+                "ora": "20:29",
+                "titolo": "La promessa\",\"prima\":true,\"description\":\"Cordoba, 1913. Mentre la Spagna è devastata da alcuni conflitti, c'è un luogo in cui, almeno in apparenza, regna la pace: è il Palazzo La Promesa, nella valle di Los Pedroches, di proprietà dei Marchesi di Lujan. E' proprio qui che Jana si fa assumere come cameriera per scoprire la verità sull'omicidio di sua madre e di suo fratello. La situazione si complica quando Jana si innamora di uno dei figli dei ricchi marchesi, Manuel. Con Jordi Coll (Il Segreto).\",\"durata\":41,\"genre\":\"Dramma Mistero\",\"category\":\"Serie TV\",\"image\":\"https://img-guidatv.org/serie/64808f42e03d43e6abc2de4a_p_1_rs_300.jpg\",\"episode_number\":28,\"series_number\":5,\"ac\":[{\"n\":\"Manuel Regueiro\",\"i\":\"8qD6PmZ7y1yPe9lY23fWy3zSFj4.jpg\",\"c\":\"\",\"u\":\"t\"}],\"director\":\"ND\",\"bk\":\"https://img-guidatv.org/serie/64808f42e03d43e6abc2de4a_b_3_rs_600.jpg\",\"inizio\":\"2026-12-16T18:48:00.000Z\",\"fine\":\"2026-12-16T19:29:00.000Z\",\"rating\":\"3,5\",\"condividi\":\"$undefined\",\"year\":\"2023\",\"tiEp\":\"Episodio 768\",\"trEp\":null},{\"id\":\"KOQfArz3QUKf\",\"title\":\"4 di sera",
+                "descrizione": "Dibattito quotidiano sui fatti salienti della giornata. Politica, economia, i principali casi di cronaca ed attualita'."
+            },
+            {
+                "ora": "21:33",
+                "titolo": "E' sempre Cartabianca",
+                "descrizione": "Talk di attualita' e politica, approfondita e commentata dagli ospiti. Bianca Berlinguer conduce dando voce a tutte le opinioni."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Canale 5",
         "categoria": "Digitale Terrestre",
         "programmi": [
-            {
-                "ora": "07:58",
-                "titolo": "Tg5",
-                "descrizione": "Le notizie piu' importanti, nazionali e internazionali, con approfondimenti e rubriche, a cura della redazione giornalistica di Canale 5."
-            },
             {
                 "ora": "08:42",
                 "titolo": "Mattino Cinque News",
@@ -464,29 +459,19 @@
                 "ora": "20:38",
                 "titolo": "La ruota della fortuna",
                 "descrizione": "Gerry Scotti, Samira e la ruota piu' famosa della tv! I concorrenti devono scoprire le frasi nascoste. Serve bravura ma la fortuna ci mette del suo!"
+            },
+            {
+                "ora": "21:20",
+                "titolo": "Panariello sotto l'albero",
+                "descrizione": "Giorgio Panariello con il suo show evento natalizio. Comicita', musica, grandi ospiti e personaggi iconici dal Modigliani Forum di Livorno."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Italia 1",
         "categoria": "Digitale Terrestre",
         "programmi": [
-            {
-                "ora": "07:23",
-                "titolo": "Walker Texas Ranger",
-                "descrizione": "I texas ranger rappresentano un baluardo di giustizia per tutta la comunità, assediata da criminali senza scrupoli. Walker e la sua squadra si impegnano per proteggere i cittadini onesti."
-            },
-            {
-                "ora": "08:10",
-                "titolo": "Station 19",
-                "descrizione": "La serie segue un gruppo di vigili del fuoco di Seattle presso la Stazione 19, nelle loro vite personali e professionali."
-            },
-            {
-                "ora": "08:57",
-                "titolo": "Chicago Fire",
-                "descrizione": "$26"
-            },
             {
                 "ora": "09:47",
                 "titolo": "Chicago Fire",
@@ -531,9 +516,24 @@
                 "ora": "15:05",
                 "titolo": "Lethal Weapon",
                 "descrizione": "Dopo la tragica morte della giovane moglie e della \"probabile\" morte del bambino che portava in grembo, il detective Martin Riggs, ex Navy Seal, si trasferisce al Los Angeles Police Department in cerca di un nuovo inizio. Per bilanciare i suoi modi bruschi e istintivi che tendono a mettere a repentaglio la sicurezza sia propria che dei suoi colleghi, gli viene affiancato un partner d'esperienza nonché padre di famiglia, il detective Roger Murtaugh."
+            },
+            {
+                "ora": "16:03",
+                "titolo": "NCIS: Los Angeles",
+                "descrizione": "La serie segue le avventure della sede di Los Angeles dell'Ufficio Progetti Speciali (Office of Special Projects, OSP), una divisione del servizio investigativo criminale della marina (Naval Criminal Investigative Service) specializzato in missioni sotto copertura."
+            },
+            {
+                "ora": "17:03",
+                "titolo": "NCIS: Los Angeles",
+                "descrizione": "La serie segue le avventure della sede di Los Angeles dell'Ufficio Progetti Speciali (Office of Special Projects, OSP), una divisione del servizio investigativo criminale della marina (Naval Criminal Investigative Service) specializzato in missioni sotto copertura."
+            },
+            {
+                "ora": "17:50",
+                "titolo": "Sport mediaset - anticipazione",
+                "descrizione": "Approfondimento quotidiano in diretta sul mondo del calcio e dello sport a cura della redazione giornalistica di Sport Mediaset."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "La7",
@@ -600,22 +600,12 @@
                 "descrizione": "Documentario che segue cinque anni degli inizi della carriera di Bowie, dalla fine degli anni Sessanta fino alla \"morte\" di Ziggy Stardust annunciata sul palco nel 1973. Interviste d'archivio inedite con alcuni dei primi collaboratori di Bowie."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "TV8",
         "categoria": "Digitale Terrestre",
         "programmi": [
-            {
-                "ora": "07:55",
-                "titolo": "Una sorpresa sotto l'albero",
-                "descrizione": "Una pragmatica giornalista impara il vero significato del Natale quando conduce un'inchiesta su un miliardario che non ha dubbi sull'esistenza di Santa Claus."
-            },
-            {
-                "ora": "09:40",
-                "titolo": "Sky TG24 in pillole",
-                "descrizione": "Il telegiornale con le notizie piu' importanti del giorno."
-            },
             {
                 "ora": "09:45",
                 "titolo": "Un fidanzato sotto l'albero",
@@ -665,34 +655,24 @@
                 "ora": "19:25",
                 "titolo": "Foodish",
                 "descrizione": "Joe Bastianich ed Enzo Iacchetti alla ricerca della cassoela più Foodish di Milano"
+            },
+            {
+                "ora": "20:30",
+                "titolo": "Italia Per Due - Anteprima",
+                "descrizione": "Tre territori, tre sfide, tre modi di vivere l’Italia: Fabio e Benedetta partono on the road per scegliere l’esperienza che li avrà conquistati di più."
+            },
+            {
+                "ora": "21:40",
+                "titolo": "Italia per due: Consigli...\",\"prima\":true,\"description\":\"Benedetta e Fabio si trovano sulla via Emilia dove vivono tre esperienze molto diverse e totalmente inaspettate\",\"durata\":60,\"genre\":\"Show\",\"category\":\"Intrattenimento\",\"image\":\"https://ethaneurope.it.imageservice.sky.com/pd-image/10f0d11b-56cd-4a94-80a6-55ac9fd3055e/background/600\",\"episode_number\":18,\"series_number\":1,\"director\":null,\"inizio\":\"2026-12-16T19:40:00.000Z\",\"fine\":\"2026-12-16T20:40:00.000Z\",\"condividi\":\"$undefined\",\"year\":\"2026\"},{\"id\":\"7qlTUi17R1MW\",\"title\":\"The Wedding Planner - Prima o poi mi sposo",
+                "descrizione": "Mary Fior (la Lopez) organizza matrimoni. Mentre è presa nella preparazione delle nozze della miliardaria Fran Donnolly, rischia di essere travolta da un cassonetto delle immondizie. A salvarla è Steve Edison, un pediatra. È il colpo di fulmine. Peccato che Steve sia proprio il promesso sposo della ricca cliente Fran."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Nove",
         "categoria": "Digitale Terrestre",
         "programmi": [
-            {
-                "ora": "07:35",
-                "titolo": "Alta infedeltà",
-                "descrizione": "1' Stagione Ep.32 - Lungo il fiume - Il sogno di Roberto è sempre stato quello di diventare un grande canottiere ma si è dovuto dedicare alla famiglia. Fino a quando non incontra Emma, che lo spinge a inseguire la sua passione e della quale si innamora."
-            },
-            {
-                "ora": "08:10",
-                "titolo": "Alta infedeltà",
-                "descrizione": "1' Stagione Ep.33 - Love stylist - Salvatore porta avanti da anni una relazione extraconiugale con Greta. In realtà, lei ignora il fatto che lui abbia divorziato. Quando, però, l'uomo inizia una seconda relazione con Loredana, le cose si complicano."
-            },
-            {
-                "ora": "08:45",
-                "titolo": "Alta infedeltà",
-                "descrizione": "3' Stagione Ep.45 - La terrazza della discordia - Michele e Luisa sono sposati da 7 anni. Si sono sempre amati nonostante la loro diversità. La loro storia procede stancamente fino a quando nell'ufficio di Michele arriva Fabrizia, la nuova stagista."
-            },
-            {
-                "ora": "09:15",
-                "titolo": "Alta infedeltà",
-                "descrizione": "3' Stagione Ep.46 - Una storia da rottamare - Antonio è sposato con Ombretta. Un giorno, mentre Antonio è impegnato nel suo lavoro, arriva Susanna un'appariscente e benestante quarantenne, abituata ad ottenere sempre ciò che desidera..."
-            },
             {
                 "ora": "09:45",
                 "titolo": "Alta infedeltà",
@@ -732,29 +712,34 @@
                 "ora": "15:35",
                 "titolo": "The Cage - Prendi e scappa",
                 "descrizione": "1' Stagione Ep.61 - Due coppie di concorrenti si sfidano in una gara a tempo per aggiudicarsi i premi di diverso valore racchiusi dentro una enorme gabbia trasparente. Conduce Amadeus con Giulia Salemi."
+            },
+            {
+                "ora": "16:40",
+                "titolo": "The Cage - Prendi e scappa",
+                "descrizione": "1' Stagione Ep.62 - Due coppie di concorrenti si sfidano in una gara a tempo per aggiudicarsi i premi di diverso valore racchiusi dentro una enorme gabbia trasparente. Conduce Amadeus con Giulia Salemi."
+            },
+            {
+                "ora": "17:40",
+                "titolo": "Little Big Italy",
+                "descrizione": "8' Stagione Ep.13 - Glasgow - Francesco Panella scopre i migliori ristoranti italiani all'estero."
+            },
+            {
+                "ora": "19:20",
+                "titolo": "Cash or Trash - Chi offre di più?",
+                "descrizione": "8' Stagione Ep.3 - Alcuni mercanti cercano di aggiudicarsi preziosi oggetti."
+            },
+            {
+                "ora": "20:35",
+                "titolo": "Cash or Trash - Chi offre di più?",
+                "descrizione": "8' Stagione Ep.47 - Fotoromanzi, bronzi, grammofoni e tavolini space age animano una puntata nostalgica. Collezionismo puro."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "20 Mediaset",
         "categoria": "Digitale Terrestre",
         "programmi": [
-            {
-                "ora": "07:19",
-                "titolo": "R.I.S. Delitti imperfetti",
-                "descrizione": "La serie racconta le avventure del reparto investigazioni scientifiche di Parma, uno dei quattro reparti dell'Arma dei Carabinieri incaricati di svolgere indagini tecniche e scientifiche sul territorio italiano. È stata trasmessa in prima visione in Italia da Canale 5 dal 12 gennaio 2005."
-            },
-            {
-                "ora": "08:09",
-                "titolo": "The Cleaning Lady",
-                "descrizione": "Crime drama sulla doppia vita di Thony De La Rosa, una dottoressa che si reca a Las Vegas per curare il figlio gravemente malato, e che finisce per lavorare come \"donna delle pulizie"
-            },
-            {
-                "ora": "08:57",
-                "titolo": "The Cleaning Lady",
-                "descrizione": "Crime drama sulla doppia vita di Thony De La Rosa, una dottoressa che si reca a Las Vegas per curare il figlio gravemente malato, e che finisce per lavorare come \"donna delle pulizie"
-            },
             {
                 "ora": "09:42",
                 "titolo": "Dr. House - Medical division",
@@ -799,19 +784,29 @@
                 "ora": "15:22",
                 "titolo": "Chicago Med",
                 "descrizione": "Medical drama spinoff di Chicago Fire sulle vite dello staff di uno degli ospedali più indaffarato della città: un'esplosione di emergenze, mediche e umane, invadono il pronto soccorso giornalmente e l'unico baluardo contro il caos imperante è il team di medici e infermieri che lottano quotidianamente per salvare le vite che finiscono nelle loro mani."
+            },
+            {
+                "ora": "16:10",
+                "titolo": "The Cleaning Lady",
+                "descrizione": "Crime drama sulla doppia vita di Thony De La Rosa, una dottoressa che si reca a Las Vegas per curare il figlio gravemente malato, e che finisce per lavorare come \"donna delle pulizie"
+            },
+            {
+                "ora": "16:57",
+                "titolo": "The Cleaning Lady",
+                "descrizione": "Crime drama sulla doppia vita di Thony De La Rosa, una dottoressa che si reca a Las Vegas per curare il figlio gravemente malato, e che finisce per lavorare come \"donna delle pulizie"
+            },
+            {
+                "ora": "17:50",
+                "titolo": "Dr. House - Medical division",
+                "descrizione": "Gregory House è un medico burbero, di un'onestà quasi brutale, scorbutico nei confronti dei pazienti con i quali, se potesse, eviterebbe persino di parlare. Afflitto da dolori cronici a una gamba, è costretto a camminare aiutandosi con un bastone."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Real Time",
         "categoria": "Digitale Terrestre",
         "programmi": [
-            {
-                "ora": "07:45",
-                "titolo": "ER: storie incredibili",
-                "descrizione": "1' Stagione Ep.6 - Dolori da parto - I dottori ricordano i casi più strani, tra cui una donna incinta convinta di avere le contrazioni, ma in realtà erano solo gli effetti collaterali del morso di un ragno!"
-            },
             {
                 "ora": "08:45",
                 "titolo": "Il forno delle meraviglie - Panettieri in gara",
@@ -866,49 +861,19 @@
                 "ora": "19:30",
                 "titolo": "Casa a prima vista",
                 "descrizione": "9' Stagione Ep.75 - Speciale Mi vs. Rm - I team di Milano e Roma tornano a sfidarsi: chi troverà la casa di montagna perfetta per una famiglia?"
+            },
+            {
+                "ora": "20:35",
+                "titolo": "Casa a prima vista",
+                "descrizione": "7' Stagione Ep.2 - Chi tra Ida, Gianluca e Mariana accontenterà tutte le richieste di Eleonora e Francesco?"
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Boing",
         "categoria": "Digitale Terrestre",
         "programmi": [
-            {
-                "ora": "07:50",
-                "titolo": "Teen Titans Go!",
-                "descrizione": "I Titans si schiantano contro un esperimento segreto del governo e si trasformano in auto ogni volta che si bagnano. Da auto provano a sconfiggere il Dottor Militare."
-            },
-            {
-                "ora": "08:00",
-                "titolo": "Teen Titans Go!",
-                "descrizione": "I Titans si recano da Chip amico tradito dal Dottor Militare per farsi aiutare a difendere la loro reputazione e ci riescono. Dottor Militare viene sconfitto."
-            },
-            {
-                "ora": "08:20",
-                "titolo": "Lo straordinario mondo di Gumball",
-                "descrizione": "Penny vuole convincere i genitori a farla vivere fuori dal proprio guscio e coinvolge Gumball in una drammatica discussione di famiglia."
-            },
-            {
-                "ora": "08:30",
-                "titolo": "Lo straordinario mondo di Gumball",
-                "descrizione": "Gumball e Darwin cercano di fare amicizia con un nuovo compagno di scuola e si ritrovano complici di un attacco alle istituzioni orchestrato dai suoi genitori."
-            },
-            {
-                "ora": "08:50",
-                "titolo": "Lo straordinario mondo di Gumball",
-                "descrizione": "Richard ha comprato un cavallo e, nel tentative di guadagnare qualcosa, in famiglia si decide di affittare la casa a una coppia di anziani turisti."
-            },
-            {
-                "ora": "09:00",
-                "titolo": "Lo straordinario mondo di Gumball",
-                "descrizione": "Richard sta aspettando un pacco che contiene l'ultimo pezzo di un puzzle. Si scatena cosi' una folle gara con il fattorino, gara dall'esito quanto mai incerto."
-            },
-            {
-                "ora": "09:20",
-                "titolo": "Lo straordinario mondo di Gumball",
-                "descrizione": "Tra Carrie e Darwin sboccia un amore travolgente ma Gumball teme che possa finire male."
-            },
             {
                 "ora": "09:30",
                 "titolo": "Lo straordinario mondo di Gumball",
@@ -933,49 +898,49 @@
                 "ora": "10:25",
                 "titolo": "Lo straordinario mondo di Gumball",
                 "descrizione": "Brown non si dichiara e Scimmia se ne va. Poi I ragazzi fanno credere al preside che Scimmia si e' trasformata in un cuscino."
+            },
+            {
+                "ora": "10:45",
+                "titolo": "Tiny Toons Looniversity",
+                "descrizione": "Il Pub dei Looney viene comprato da Montana Max un nuovo studente della ACME, ricco e senza scrupoli. Buster decide di dargli filo da torcere."
+            },
+            {
+                "ora": "11:15",
+                "titolo": "Tiny Toons Looniversity",
+                "descrizione": "E' la settimana della guerra degli scherzi e la Acme e la Aqua si affrontano come vuole la tradizione. Chi sara' il vincitore?"
+            },
+            {
+                "ora": "11:40",
+                "titolo": "Looney Tunes Cartoons",
+                "descrizione": "Bertie e Hubie vogliono rubare in un negozio di formaggi/L'agente Porky ferma Daffy/Porky vorrebbe insegnare a Cicero il Bowling."
+            },
+            {
+                "ora": "11:50",
+                "titolo": "Looney Tunes Cartoons",
+                "descrizione": "Eta' della pietra: Porky e Daffy vanno a caccia di dinosauri/Taddeo come al solito da' la caccia a Bugs ma ottiene solo un pesante trofeo."
+            },
+            {
+                "ora": "12:10",
+                "titolo": "Looney Tunes Cartoons",
+                "descrizione": "Finestra mobile - Porky vuole far fare il bagno a Daffy per un concorso/Barnyard Dog cerca un hobby/Taddeo inventa una macchina per fare panini/Porky affronta Silvestro."
+            },
+            {
+                "ora": "12:20",
+                "titolo": "Looney Tunes Cartoons",
+                "descrizione": "Petunia distrugge il giardino di sig.ra Orsa/Porky e' alle prese con l'uscita serale di Silvestro/Porky va a lezione di yoga da Daffy."
+            },
+            {
+                "ora": "12:40",
+                "titolo": "Craig",
+                "descrizione": "Una giornata stranamente calda al ruscello scioglie i ghiaccioli di Kit."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "K2",
         "categoria": "Digitale Terrestre",
         "programmi": [
-            {
-                "ora": "07:50",
-                "titolo": "Alvinnn!!! And the Chipmunks",
-                "descrizione": "2' Stagione Ep.14 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Seville, che diventano un fenomeno musicale."
-            },
-            {
-                "ora": "08:00",
-                "titolo": "Alvinnn!!! And the Chipmunks",
-                "descrizione": "2' Stagione Ep.15 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Seville, che diventano un fenomeno musicale."
-            },
-            {
-                "ora": "08:15",
-                "titolo": "Alvinnn!!! And the Chipmunks",
-                "descrizione": "2' Stagione Ep.16 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Seville, che diventano un fenomeno musicale."
-            },
-            {
-                "ora": "08:30",
-                "titolo": "Alvinnn!!! And the Chipmunks",
-                "descrizione": "2' Stagione Ep.17 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Seville, che diventano un fenomeno musicale."
-            },
-            {
-                "ora": "08:45",
-                "titolo": "Alvinnn!!! And the Chipmunks",
-                "descrizione": "2' Stagione Ep.18 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Seville, che diventano un fenomeno musicale."
-            },
-            {
-                "ora": "08:55",
-                "titolo": "Alvinnn!!! And the Chipmunks",
-                "descrizione": "2' Stagione Ep.19 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Seville, che diventano un fenomeno musicale."
-            },
-            {
-                "ora": "09:05",
-                "titolo": "Alvinnn!!! And the Chipmunks",
-                "descrizione": "2' Stagione Ep.20 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Seville, che diventano un fenomeno musicale."
-            },
             {
                 "ora": "09:20",
                 "titolo": "Il barbiere pasticciere",
@@ -1000,64 +965,49 @@
                 "ora": "11:10",
                 "titolo": "Alvinnn!!! And the Chipmunks",
                 "descrizione": "2' Stagione Ep.21 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Seville, che diventano un fenomeno musicale."
+            },
+            {
+                "ora": "11:20",
+                "titolo": "Alvinnn!!! And the Chipmunks",
+                "descrizione": "2' Stagione Ep.22 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Seville, che diventano un fenomeno musicale."
+            },
+            {
+                "ora": "11:35",
+                "titolo": "Alvinnn!!! And the Chipmunks",
+                "descrizione": "2' Stagione Ep.23 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Seville, che diventano un fenomeno musicale."
+            },
+            {
+                "ora": "11:45",
+                "titolo": "Alvinnn!!! And the Chipmunks",
+                "descrizione": "2' Stagione Ep.24 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Seville, che diventano un fenomeno musicale."
+            },
+            {
+                "ora": "12:00",
+                "titolo": "Alvinnn!!! And the Chipmunks",
+                "descrizione": "2' Stagione Ep.25 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Seville, che diventano un fenomeno musicale."
+            },
+            {
+                "ora": "12:15",
+                "titolo": "Alvinnn!!! And the Chipmunks",
+                "descrizione": "2' Stagione Ep.26 - Le avventure di tre scoiattoli dalla voce incredibile, 'adottati' da Dave Seville, che diventano un fenomeno musicale."
+            },
+            {
+                "ora": "12:30",
+                "titolo": "Il barbiere pasticciere",
+                "descrizione": "5' Stagione Ep.8 - Una fetta di pane è il barbiere più talentuoso del mondo."
+            },
+            {
+                "ora": "12:40",
+                "titolo": "Il barbiere pasticciere",
+                "descrizione": "1' Stagione Ep.7 - Le divertenti avventure del barbiere più talentuoso del mondo, una fetta di pane, capace di trasformare ogni semplice dolcetto in uno straordinario cupcake, ideando incredibili tagli di capelli!"
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Rai Gulp",
         "categoria": "Digitale Terrestre",
         "programmi": [
-            {
-                "ora": "07:35",
-                "titolo": "Winx Club - The Magic is Back",
-                "descrizione": "L'anello di Stella viene rubato. Le Winx si intrufolano a Torrenuvola per recuperarlo e Bloom scopre un nuovo potere: il legame tra le fate si rafforza"
-            },
-            {
-                "ora": "08:00",
-                "titolo": "Gli Sgraffignoli - L'Anello Perduto",
-                "descrizione": "Arietta si offre di aiutare Tom a recuperare l'anello della nonna, finito nello scarico del lavandino. Purtroppo, l'impresa si rivela più difficile del previsto, quando l'anello finisce nel nido di una gazza ladra. Grazie all'aiuto di Pod e ai suoi consigli esperti, padre e figlia riescono a recuperare il gioiello, e a riportarlo in cucina."
-            },
-            {
-                "ora": "08:10",
-                "titolo": "Gli Sgraffignoli - Del Sano Riposo",
-                "descrizione": "Nel tentativo di sistemare sempre tutto da solo per aiutare la comunità, Pod è impegnato su tutti i fronti e finisce per farsi male. Preoccupate, Milly e Arietta decidono di imporgli qualche giorno di riposo per permettergli di riprendere fiato... ma distogliere un maniaco del lavoro dai suoi compiti non è affatto facile! Madre e figlia se ne renderanno presto conto, mentre Pod impiegherà più tempo a riconoscere l'ovvio: quando è troppo è troppo!"
-            },
-            {
-                "ora": "08:20",
-                "titolo": "Gli Sgraffignoli - La Grappiglia",
-                "descrizione": "Arietta, Yuna e Gurnard devono imparare una tecnica di arrampicata degli Sgraffignoli: la Grappiglia. Arietta non ci riesce e si spazientisce. Tom le confida di avere un portafortuna che lo aiuta ad avere fiducia in sé stesso, e così Arietta decide di sgraffignolarne uno identico a quello di Tom. Mentre è in cucina, però, rischia di essere vista da Ludo. Per salvarla, Gurnard finisce in una trappola costruita dal ragazzo. A quel punto Arietta, affidandosi al suo portafortuna, riesce a usare la tecnica della Grappiglia per liberare Gurnard, scoprendo solo in seguito che l'amuleto le era caduto all'inizio della scalata."
-            },
-            {
-                "ora": "08:35",
-                "titolo": "Boyster - Super Mollusco",
-                "descrizione": "Rafik chiede a Boyster di produrre delle perle per conquistare la ragazza nuova Claudine."
-            },
-            {
-                "ora": "08:45",
-                "titolo": "Boyster - Super Mollusco",
-                "descrizione": "Boyster si finge un esperto dello snowboard quando Alicia gli chiede di accompagnarla."
-            },
-            {
-                "ora": "08:55",
-                "titolo": "Boyster - Super Mollusco",
-                "descrizione": "Appena Eugene comincia a starnutire, Boyster e Shelby temono che sia allergico a loro."
-            },
-            {
-                "ora": "09:10",
-                "titolo": "OGM Travels",
-                "descrizione": "È in arrivo un turista proveniente da un pianeta la cui superfice è composta al 95% da acqua marina, e ha scelto come meta il placido Lago Blu. Problema: Il turista abituato all'acqua marina non potrà certo bagnarsi in quella dolce del lago. Dopo averci pensato ben cinque secondi, Elvis ha la soluzione: basterà salare l'acqua del lago al punto giusto."
-            },
-            {
-                "ora": "09:20",
-                "titolo": "OGM Travels",
-                "descrizione": "Una tranquilla giornata di relax senza clienti si trasforma in una tragedia quando Johnson scopre che Elvis da anni \"smaltisce\" le gomme da masticare facendole smaterializzare dalla Doccia Quantica. Johnson non transige: dovranno andare in quel luogo a verificare i danni fatti. Ma a complicare le cose arriva Lester, che affida loro, suo cugino Chester."
-            },
-            {
-                "ora": "09:35",
-                "titolo": "Tiny & Co.",
-                "descrizione": "Il segreto orticello di carote di Chopper suscita sospetti... e presto Tiny e Zip sono convinti che quelle carote rendano invisibili."
-            },
             {
                 "ora": "09:45",
                 "titolo": "Tiny & Co.",
@@ -1067,44 +1017,64 @@
                 "ora": "09:55",
                 "titolo": "Tiny & Co.",
                 "descrizione": "Quando una ghianda magica annuncia una catastrofe, Tiny giura di proteggere i suoi amici... e finisce per diventare lei stessa un vero disastro."
+            },
+            {
+                "ora": "10:15",
+                "titolo": "Sonic Boom",
+                "descrizione": "Durante uno scontro particolarmente pericoloso con il Dr. Eggman, Tails rimane ferito. Convinto che la vita da assistente sia troppo rischiosa per il suo migliore amico, Sonic decide di sostituirlo e avvia una grande selezione per trovare un nuovo compagno d'avventure. Tra i candidati, però, compare un aspirante del tutto inatteso: il Dr. Eggman in persona."
+            },
+            {
+                "ora": "10:20",
+                "titolo": "Sonic Boom",
+                "descrizione": "Mentre il suo laboratorio è in fase di ristrutturazione, il Dr. Eggman si trasferisce temporaneamente a casa di Tails. Ben presto si rivela un coinquilino insopportabile, mettendo a dura prova la pazienza di Sonic e dei suoi amici."
+            },
+            {
+                "ora": "10:40",
+                "titolo": "Io alla tua età...",
+                "descrizione": "Paul ristabilisce la corrispondenza tra Solange e la sua amica Ramona negli anni '50, ma scopre con sorpresa che Ramona è in realtà il loro nemico, Raúl..."
+            },
+            {
+                "ora": "10:45",
+                "titolo": "Io alla tua età...",
+                "descrizione": "Paul manipola la sorella per evitare di fare le faccende. Negli anni '80, Paul incita Albert a far ingelosire Marisol, ma il piano si ritorce loro contro... alla grande."
+            },
+            {
+                "ora": "11:00",
+                "titolo": "Io alla tua età...",
+                "descrizione": "Convinto di conoscere la storia della scomparsa di Bisù, Paul nel passato commette errori che ostacolano il ritrovamento del cane, contraddicendo i suoi ricordi."
+            },
+            {
+                "ora": "11:15",
+                "titolo": "Heidi 3D",
+                "descrizione": "Heidi è una bambina orfana che abita con la zia materna Dete. Un giorno la zia, per problemi di lavoro, è costretta a portare la bambina a vivere col nonno, che abita sulle Alpi svizzere. \"Il vecchio delle Alpi\" come viene chiamato dagli abitanti del villaggio, è un vecchio brontolone, che non accetta di buon grado la cosa, ma col passare del tempo Heidi, con la sua simpatia ed innocenza, riuscirà a conquistare il suo cuore.Da quel giorno la bambina passerà la vita nei pascoli di montagna, aiutando il pastorello Peter a pascolare le capre. In seguito conoscerà Clara, una ragazzina di città immobilizzata su una sedia a rotelle, che diventerà una sua grande amica. La seconda serie di Heidi è una serie animata franco-australiana, creata in computer grafica, co-prodotta dallo Studio 100 Animation remake di Heidi di Isao Takahata e Hayao Miyazaki."
+            },
+            {
+                "ora": "11:40",
+                "titolo": "Heidi 3D",
+                "descrizione": "Heidi è una bambina orfana che abita con la zia materna Dete. Un giorno la zia, per problemi di lavoro, è costretta a portare la bambina a vivere col nonno, che abita sulle Alpi svizzere. \"Il vecchio delle Alpi\" come viene chiamato dagli abitanti del villaggio, è un vecchio brontolone, che non accetta di buon grado la cosa, ma col passare del tempo Heidi, con la sua simpatia ed innocenza, riuscirà a conquistare il suo cuore.Da quel giorno la bambina passerà la vita nei pascoli di montagna, aiutando il pastorello Peter a pascolare le capre. In seguito conoscerà Clara, una ragazzina di città immobilizzata su una sedia a rotelle, che diventerà una sua grande amica. La seconda serie di Heidi è una serie animata franco-australiana, creata in computer grafica, co-prodotta dallo Studio 100 Animation remake di Heidi di Isao Takahata e Hayao Miyazaki."
+            },
+            {
+                "ora": "12:05",
+                "titolo": "Mia and Me",
+                "descrizione": "Mia torna a Centopia. È sconvolta dai terremoti, e il re dei Pan si è nascosto, proprio quando I tre elfi avrebbero bisogno di avere informazioni su un misterioso flauto di pietra."
+            },
+            {
+                "ora": "12:30",
+                "titolo": "Mia and Me",
+                "descrizione": "Una nuova isola porta nuovi pericoli! Mia e gli elfi scoprono un villaggio abbandonato e un branco di unicorni selvaggi che potrebbe avere la chiave per una scoperta ancora più grande!"
+            },
+            {
+                "ora": "12:55",
+                "titolo": "Ewilan dei due mondi",
+                "descrizione": "Camille e Salim, arrivati nel mondo di Gwendalavir, vengono immediatamente attaccati dai Marciatori, creature mostruose dalle quali vengono salvati grazie all'intervento di Edwin Til' Illan, comandante della Legione Nera. Durante la notte trascorsa nel bosco, Camille manifesta per la prima volta in questo mondo il potere del Disegno per accendere un fuoco; Edwin resta sbalordito poiché la ragazza è riuscita a disegnare nonostante il Sigillo, un incantesimo che impedisce quasi del tutto agli umani di accedere alle Spire dell'Immaginazione."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Frisbee",
         "categoria": "Digitale Terrestre",
         "programmi": [
-            {
-                "ora": "07:45",
-                "titolo": "Curioso come George",
-                "descrizione": "5' Stagione Ep.4 - Una serie basata sui libri di Margret e H. A. Rey. George, simpatica scimmietta, scopre ogni giorno cose sorprendenti sul funzionamento di tutto ciò che la circonda."
-            },
-            {
-                "ora": "08:15",
-                "titolo": "Curioso come George",
-                "descrizione": "5' Stagione Ep.5 - Una serie basata sui libri di Margret e H. A. Rey. George, simpatica scimmietta, scopre ogni giorno cose sorprendenti sul funzionamento di tutto ciò che la circonda."
-            },
-            {
-                "ora": "08:40",
-                "titolo": "Curioso come George",
-                "descrizione": "5' Stagione Ep.6 - Una serie basata sui libri di Margret e H. A. Rey. George, simpatica scimmietta, scopre ogni giorno cose sorprendenti sul funzionamento di tutto ciò che la circonda."
-            },
-            {
-                "ora": "09:00",
-                "titolo": "Giust'in Tempo",
-                "descrizione": "1' Stagione Ep.5 - Noi vichinghi siam - Giustino, Ciuffetto e Olivia salpano con un gruppo di vichinghi per vivere un'emozionante avventura per mari!"
-            },
-            {
-                "ora": "09:15",
-                "titolo": "Giust'in Tempo",
-                "descrizione": "1' Stagione Ep.6 - Chi ha rubato le galline - Le galline di Olivia sono scomparse."
-            },
-            {
-                "ora": "09:30",
-                "titolo": "Alvinnn!!! And the Chipmunks",
-                "descrizione": "5' Stagione Ep.46 - Proseguono le avventure dei tre fratelli scoiattoli dotati di una voce incredibile e di uno straordinario talento musicale."
-            },
             {
                 "ora": "09:40",
                 "titolo": "Alvinnn!!! And the Chipmunks",
@@ -1134,19 +1104,44 @@
                 "ora": "10:50",
                 "titolo": "Alvinnn!!! And the Chipmunks",
                 "descrizione": "5' Stagione Ep.52 - Proseguono le avventure dei tre fratelli scoiattoli dotati di una voce incredibile e di uno straordinario talento musicale."
+            },
+            {
+                "ora": "11:00",
+                "titolo": "Floopaloo",
+                "descrizione": "1' Stagione Ep.5 - Lisa e Matias trascorrono l'estate in un luogo dai magici paesaggi. Tra in fiumi verticali, pietre baffute e alberi dei ricordi, troveranno delle creature leggendarie."
+            },
+            {
+                "ora": "11:25",
+                "titolo": "Floopaloo",
+                "descrizione": "1' Stagione Ep.6 - Lisa e Matias trascorrono l'estate in un luogo dai magici paesaggi. Tra in fiumi verticali, pietre baffute e alberi dei ricordi, troveranno delle creature leggendarie."
+            },
+            {
+                "ora": "11:55",
+                "titolo": "Curioso come George",
+                "descrizione": "6' Stagione Ep.5 - Una serie basata sui libri di Margret e H. A. Rey. George, simpatica scimmietta, scopre ogni giorno cose sorprendenti sul funzionamento di tutto ciò che la circonda."
+            },
+            {
+                "ora": "12:20",
+                "titolo": "Curioso come George",
+                "descrizione": "6' Stagione Ep.6 - Una serie basata sui libri di Margret e H. A. Rey. George, simpatica scimmietta, scopre ogni giorno cose sorprendenti sul funzionamento di tutto ciò che la circonda."
+            },
+            {
+                "ora": "12:30",
+                "titolo": "Curioso come George",
+                "descrizione": "8' Stagione Ep.6 - Una serie basata sui libri di Margret e H. A. Rey. George, simpatica scimmietta, scopre ogni giorno cose sorprendenti sul funzionamento di tutto ciò che la circonda."
+            },
+            {
+                "ora": "13:00",
+                "titolo": "Grizzy e i Lemming",
+                "descrizione": "4' Stagione Ep.37 - Un grizzly si insedia nella casa super tecnologica di un ranger, ma dovrà fare i conti con una famigliola di lemmings che non ha nessuna intenzione di sloggiare!"
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "DMAX",
         "categoria": "Digitale Terrestre",
         "programmi": [
-            {
-                "ora": "07:40",
-                "titolo": "Per un pugno di giada",
-                "descrizione": "4' Stagione Ep.1 - Una squadra va alla ricerca della preziosa giada."
-            },
             {
                 "ora": "09:25",
                 "titolo": "Border Security: Nord Europa",
@@ -1201,19 +1196,19 @@
                 "ora": "23:45",
                 "titolo": "Mr. Oro: tutto ha un prezzo",
                 "descrizione": "2' Stagione Ep.12 - Seguiamo le giornate di Mr. Oro alle prese con clienti di ogni tipo."
+            },
+            {
+                "ora": "00:20",
+                "titolo": "Mr. Oro: tutto ha un prezzo",
+                "descrizione": "2' Stagione Ep.13 - Seguiamo le giornate di Mr. Oro alle prese con clienti di ogni tipo."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Rai Sport",
         "categoria": "Digitale Terrestre",
         "programmi": [
-            {
-                "ora": "07:45",
-                "titolo": "Tiro A Volo: Coppa Del Mondo 2026 - Finali: Fossa Olimpica",
-                "descrizione": "A Roma va in scena l'atto conclusivo della Coppa del Mondo di tiro a volo nella Fossa Olimpica. I migliori specialisti internazionali si sfidano nelle finali femminile e maschile per conquistare il titolo della World Cup Final 2026."
-            },
             {
                 "ora": "09:35",
                 "titolo": "Snowboard: Coppa Del Mondo 2026-2027 - Secret Garden: Halfpipe",
@@ -1268,29 +1263,19 @@
                 "ora": "19:45",
                 "titolo": "Basket: Serie A2 Old Wild West 2026-2027 - 15a Giornata: Flats Service Fortitudo Bologna - CMT Orange Tools Pesaro",
                 "descrizione": "Nella 15ª giornata della Serie A2 Old Wild West 2026-2027, Flats Service Fortitudo Bologna e CMT Orange Tools Pesaro si affrontano in una nuova sfida del campionato cadetto. I padroni di casa cercano punti per restare nelle primissime posizioni, mentre Pesaro prova a risalire la classifica."
+            },
+            {
+                "ora": "22:00",
+                "titolo": "Speciale TG Sport: Paladino D'Oro 2026",
+                "descrizione": "Paladino d'Oro"
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sportitalia",
         "categoria": "Digitale Terrestre",
         "programmi": [
-            {
-                "ora": "07:00",
-                "titolo": "Sportitaliamercato",
-                "descrizione": "Il programma tratta le vicende del calciomercato sia nella sessione estiva che in quella invernale e va in onda alle ore 23.00 dal lunedì al venerdì"
-            },
-            {
-                "ora": "08:00",
-                "titolo": "Otto In Punto",
-                "descrizione": "Otto In Punto"
-            },
-            {
-                "ora": "08:30",
-                "titolo": "Otto In Punto",
-                "descrizione": "Otto In Punto"
-            },
             {
                 "ora": "09:00",
                 "titolo": "Tutti in campo",
@@ -1335,34 +1320,29 @@
                 "ora": "18:00",
                 "titolo": "Campionato Primavera Milan-Parma",
                 "descrizione": "Campionato Primavera Milan-Parma"
+            },
+            {
+                "ora": "20:00",
+                "titolo": "Speciale Serie C",
+                "descrizione": "Speciale Serie C"
+            },
+            {
+                "ora": "21:30",
+                "titolo": "Si Motori",
+                "descrizione": "Trasmissione ideata per gli appassionati dei motori, interviste in esclusiva,uno spazio dedicato alla presentazione dei nuovi modelli con le ultime news dal mondo delle quattro ruote. Condotto da Filippo Gherardi"
+            },
+            {
+                "ora": "22:00",
+                "titolo": "Ski Magazine",
+                "descrizione": "Ski Magazine"
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Sport 24",
         "categoria": "Sport",
         "programmi": [
-            {
-                "ora": "07:30",
-                "titolo": "News Line",
-                "descrizione": "Tutto quello che è accaduto nel panorama sportivo delle ultime 24 ore, con analisi, notizie, e una lettura dei giornali che troveremo in edicola"
-            },
-            {
-                "ora": "08:00",
-                "titolo": "News Line",
-                "descrizione": "Tutto quello che è accaduto nel panorama sportivo delle ultime 24 ore, con analisi, notizie, e una lettura dei giornali che troveremo in edicola"
-            },
-            {
-                "ora": "08:30",
-                "titolo": "News Line",
-                "descrizione": "Tutto quello che è accaduto nel panorama sportivo delle ultime 24 ore, con analisi, notizie, e una lettura dei giornali che troveremo in edicola"
-            },
-            {
-                "ora": "09:00",
-                "titolo": "News Line",
-                "descrizione": "Tutto quello che è accaduto nel panorama sportivo delle ultime 24 ore, con analisi, notizie, e una lettura dei giornali che troveremo in edicola"
-            },
             {
                 "ora": "09:30",
                 "titolo": "News Line",
@@ -1402,9 +1382,29 @@
                 "ora": "13:00",
                 "titolo": "Il Calcio è Servito",
                 "descrizione": "Tutte le notizie e gli approfondimenti della giornata. I collegamenti dalle sedi di allenamento e l'avvicinamento alle partite della settimana."
+            },
+            {
+                "ora": "13:30",
+                "titolo": "Il Calcio è Servito",
+                "descrizione": "Tutte le notizie e gli approfondimenti della giornata. I collegamenti dalle sedi di allenamento e l'avvicinamento alle partite della settimana."
+            },
+            {
+                "ora": "14:00",
+                "titolo": "Euro Show",
+                "descrizione": "Il meglio del calcio internazionale con tutte le notizie, i gol, le immagini e le voci dei protagonisti di Premier League, Bundesliga."
+            },
+            {
+                "ora": "14:30",
+                "titolo": "Sport 24 Today",
+                "descrizione": "Le notizie e i commenti del giorno, le anteprime e l'attualita' con servizi, commenti, interviste e collegamenti."
+            },
+            {
+                "ora": "15:00",
+                "titolo": "Sport 24 Today",
+                "descrizione": "Le notizie e i commenti del giorno, le anteprime e l'attualita' con servizi, commenti, interviste e collegamenti."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Sport Uno",
@@ -1471,22 +1471,12 @@
                 "descrizione": "Champions League Femminile. - Le pantere di Conegliano volano in Polonia per la sfida contro Resovia. Tc Cristiano-Sangiuliano"
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Sport Calcio",
         "categoria": "Sport",
         "programmi": [
-            {
-                "ora": "07:45",
-                "titolo": "Como - Bologna",
-                "descrizione": "Lariani ancora quinti dopo il ko di Monza (2-0). Il Bologna viene dall'1-0 alla Roma, la 5a vittoria in 7 giornate. Non ha mai vinto a Como, 8 ko e 4 pari. TC: Massara-Montolivo"
-            },
-            {
-                "ora": "08:15",
-                "titolo": "UEFA Champions League Magazine",
-                "descrizione": "Approfondimento sportivo calcistico dedicato alla UEFA Champions League."
-            },
             {
                 "ora": "08:45",
                 "titolo": "Juventus - Monza",
@@ -1536,19 +1526,24 @@
                 "ora": "20:10",
                 "titolo": "1a parte",
                 "descrizione": "maledetta. - La favola della squadra di Maestrelli, che dalla serie B sfioro' lo scudetto nel 73, per poi vincerlo nel 74, grazie a un allenatore bonario e psicologo."
+            },
+            {
+                "ora": "21:05",
+                "titolo": "Pistole e Palloni",
+                "descrizione": "e maledetta. - La storia di un gruppo stravagante, che giocava a calcio e con le pistole nel contesto di forti contrasti sociali della Roma violenta degli anni '70."
+            },
+            {
+                "ora": "22:05",
+                "titolo": "La maledizione",
+                "descrizione": "maledetta. - Dopo l'addio di Chinaglia, la malattia di Maestrelli mina le fondamenta di quella squadra miracolo, che si sfalda, sconvolta della tragedia Re Cecconi"
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Sport Tennis",
         "categoria": "Sport",
         "programmi": [
-            {
-                "ora": "06:00",
-                "titolo": "Tennis Atp 500 - Ep. 44 - Tennis Atp 500 2026 Rio De Janeiro Finale 22/02/2026",
-                "descrizione": "ATP 500 Rio de Janeiro"
-            },
             {
                 "ora": "09:05",
                 "titolo": "Aces: I numeri 1 del tennis",
@@ -1603,34 +1598,19 @@
                 "ora": "23:10",
                 "titolo": "Master",
                 "descrizione": "Heroes. - Ripercorriamo l'evoluzione storica e il fascino delle ATP Finals, commentando le finali piu' iconiche e le rivalita' che hanno segnato l'albo d'oro del torneo. Panatta e Bertolucci condividono retroscena vissuti nel circuito degli anni '70."
+            },
+            {
+                "ora": "00:00",
+                "titolo": "Sabalenka - Rybakyna, Finale Singolare",
+                "descrizione": "Singolare Tennis: WTA 1000 Indian Wells. - SABALENKA-RYBAKINA - In finale al Wta 1000 di Indian Wells si affrontano la n.1 del mondo Aryna Sabalenka e la nuova n.2 Elena Rybakina. Tc: Boschetto-Rossi."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Sport F1",
         "categoria": "Sport",
         "programmi": [
-            {
-                "ora": "06:55",
-                "titolo": "GP Stati Uniti: Gara",
-                "descrizione": "A Austin il primo match point per Kimi Antonelli: anche se le probabilita' non sono tante, in Texas puo' gia' laurearsi campione del mondo. Telecronaca di Carlo Vanzini, Marc Gene' e Roberto Chinchero."
-            },
-            {
-                "ora": "08:05",
-                "titolo": "Stati Uniti",
-                "descrizione": "Highlights F1 Academy"
-            },
-            {
-                "ora": "08:30",
-                "titolo": "F2 Chasing The Dream 2026 Ep.13 Season Finale Build Up 27/11/2026",
-                "descrizione": "Season Finale Build Up 27/11/2026 F2 Chasing The Dream. - Scopriamo se la F2 e' ancora la porta d'accesso alla F1. Anche se troppi campioni restano al palo e tanti arrivano dalle Academy, il campionato cadetto rimane oggi l'ascensore per la serie A."
-            },
-            {
-                "ora": "08:45",
-                "titolo": "Fil Rouge",
-                "descrizione": "Fil Rouge"
-            },
             {
                 "ora": "09:00",
                 "titolo": "GP Singapore: Sprint",
@@ -1670,24 +1650,34 @@
                 "ora": "14:30",
                 "titolo": "F2 Chasing The Dream 2026 Ep.13 Season Finale Build Up 27/11/2026",
                 "descrizione": "Season Finale Build Up 27/11/2026 F2 Chasing The Dream. - Scopriamo se la F2 e' ancora la porta d'accesso alla F1. Anche se troppi campioni restano al palo e tanti arrivano dalle Academy, il campionato cadetto rimane oggi l'ascensore per la serie A."
+            },
+            {
+                "ora": "14:45",
+                "titolo": "Fil Rouge",
+                "descrizione": "Fil Rouge"
+            },
+            {
+                "ora": "15:00",
+                "titolo": "GP Singapore: Sprint",
+                "descrizione": "Prima gara del weekend sulla distanza di 100km: tra i muri di Marina Bay chi conquistera' gli 8 punti in palio per il vincitore? Telecronaca di Carlo Vanzini, Marc Gene' e Roberto Chinchero."
+            },
+            {
+                "ora": "16:00",
+                "titolo": "GP Singapore: Gara",
+                "descrizione": "Gara n^ 17 della stagione: tra le luci di Marina Bay Verstappen non ha mai vinto e negli ultimi 4 anni hanno trionfato 4 team diversi. Telecronaca di Carlo Vanzini, Marc Gene' e Roberto Chinchero."
+            },
+            {
+                "ora": "17:00",
+                "titolo": "Komplimenti Kampione",
+                "descrizione": "Komplimenti KAmpione"
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Sport Legend",
         "categoria": "Sport",
         "programmi": [
-            {
-                "ora": "07:30",
-                "titolo": "Vialli",
-                "descrizione": "Dal 1990 al 2010: storie di imprese e campioni di uno straordinario ventennio di calcio, immagini e suoni di un'epoca indimenticabile. A cura di Stefano Borghi"
-            },
-            {
-                "ora": "08:00",
-                "titolo": "Enzo Ferrari",
-                "descrizione": "L'Uomo, la Rossa, il Mito. Giorgio Porra' racconta Enzo Ferrari: trionfi in pista, dolori privati e la storia di un visionario che ha reso Ferrari sinonimo di velocita' ed eccellenza"
-            },
             {
                 "ora": "09:00",
                 "titolo": "Scugnizzi per sempre",
@@ -1737,39 +1727,24 @@
                 "ora": "17:50",
                 "titolo": "Scugnizzi per sempre",
                 "descrizione": "Le stagioni successive regalano le prime gioie sportive. Nel 1989 va in scena la partita più epica: la finale della Coppa delle Coppe contro il grande Real Madrid."
+            },
+            {
+                "ora": "19:00",
+                "titolo": "Kakà: tutti i gol in Champions League",
+                "descrizione": "La magia col Celtic, la storica doppietta di Old Trafford fino all'ultima perla contro l'Atletico: riviviamo tutti i gol di Kaka' in Champions League con le maglie di Milan e Real Madrid."
+            },
+            {
+                "ora": "19:15",
+                "titolo": "Ljubo - L'uomo Salvato Dal Tennis - Ep. 1 - 1a parte",
+                "descrizione": "tennis. - Ljubo - L'uomo salvato dal tennis"
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Sport MotoGP",
         "categoria": "Sport",
         "programmi": [
-            {
-                "ora": "07:45",
-                "titolo": "Speciale Gigi Dall'Igna",
-                "descrizione": "Gigi Dall'Igna, direttore generale di Ducati Corse, ha raggiunto il traguardo delle 100 vittorie in MotoGp con la casa di Borgo Panigale. Con lui scopriamo quali sono le milestone di questo traguardo"
-            },
-            {
-                "ora": "08:00",
-                "titolo": "Speciale Eicma Motolive 2026",
-                "descrizione": "In questo speciale vediamo il dietro le quinte dell'edizione 2026 di Motolive ad Eicma, dove molti piloti si sono sfidati durante la Champions Charity Race."
-            },
-            {
-                "ora": "08:30",
-                "titolo": "Social Media Rider 2026 Ep.6 18/11/2026",
-                "descrizione": "18/11/2026 Social Media Rider. - La rassegna settimanale delle varie attivita' sui social network da parte dei piloti del motomondiale."
-            },
-            {
-                "ora": "08:45",
-                "titolo": "Guido Meda",
-                "descrizione": "Guido Meda apre il suo armadietto personale mostrando oggetti legati alla sua storia e alle sue passioni, tra cui il pistone di Marco Simoncelli e la cloche legata ad Ambrogio Fogar."
-            },
-            {
-                "ora": "09:05",
-                "titolo": "GP Austria: Sprint Race",
-                "descrizione": "Quindicesimo appuntamento del mondiale 2026: al Red Bull Ring, in Austria, si accendono i motori per la Sprint della MotoGP. Telecronaca Meda- Sanchini"
-            },
             {
                 "ora": "09:45",
                 "titolo": "GP Austria: Gara",
@@ -1804,29 +1779,39 @@
                 "ora": "13:30",
                 "titolo": "Team Marquez Vs Team Martin",
                 "descrizione": "Dietro a due piloti c'e' sempre un team che lavora per portarli al successo. In questo speciale scopriamo chi sono i capotecnici e i telemetristi che supportano Marc Marquez e Jorge Martin."
+            },
+            {
+                "ora": "13:45",
+                "titolo": "Speciale Gigi Dall'Igna",
+                "descrizione": "Gigi Dall'Igna, direttore generale di Ducati Corse, ha raggiunto il traguardo delle 100 vittorie in MotoGp con la casa di Borgo Panigale. Con lui scopriamo quali sono le milestone di questo traguardo"
+            },
+            {
+                "ora": "14:00",
+                "titolo": "Speciale Eicma Motolive 2026",
+                "descrizione": "In questo speciale vediamo il dietro le quinte dell'edizione 2026 di Motolive ad Eicma, dove molti piloti si sono sfidati durante la Champions Charity Race."
+            },
+            {
+                "ora": "14:30",
+                "titolo": "Social Media Rider 2026 Ep.6 18/11/2026",
+                "descrizione": "18/11/2026 Social Media Rider. - La rassegna settimanale delle varie attivita' sui social network da parte dei piloti del motomondiale."
+            },
+            {
+                "ora": "14:45",
+                "titolo": "Guido Meda",
+                "descrizione": "Guido Meda apre il suo armadietto personale mostrando oggetti legati alla sua storia e alle sue passioni, tra cui il pistone di Marco Simoncelli e la cloche legata ad Ambrogio Fogar."
+            },
+            {
+                "ora": "15:05",
+                "titolo": "GP Austria: Sprint Race",
+                "descrizione": "Quindicesimo appuntamento del mondiale 2026: al Red Bull Ring, in Austria, si accendono i motori per la Sprint della MotoGP. Telecronaca Meda- Sanchini"
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Sport Basket",
         "categoria": "Sport",
         "programmi": [
-            {
-                "ora": "05:00",
-                "titolo": "Portland Trail Blazers - Denver Nuggets",
-                "descrizione": "Denver Nuggets NBA. - Reduci da tre sconfitte consecutive, i Blazers di Avdija e Morant sfidano i Nuggets guidati dal solito duo Jokic-Murray. Telecronaca di F. Bonfardeci e D. Pessina"
-            },
-            {
-                "ora": "08:00",
-                "titolo": "Basket Room Serie A",
-                "descrizione": "Il riassunto della giornata di campionato, tra highlights e interviste. Con Giulia Cicchine'."
-            },
-            {
-                "ora": "08:30",
-                "titolo": "Basket Room NBA",
-                "descrizione": "Il programma di approfondimento sulla pallacanestro statunitense dei professionisti, con video esclusivi, interviste e ospiti in studio."
-            },
             {
                 "ora": "08:45",
                 "titolo": "Napoli Basketball - WKS Slask Wroclaw",
@@ -1871,9 +1856,24 @@
                 "ora": "17:55",
                 "titolo": "Besiktas - Armani Olimpia Milano",
                 "descrizione": "Milano Eurolega. - I ragazzi di Banchi volano ad Istanbul per allungare la striscia di cinque vittorie consecutive in Europa. Dall'altra parte i turchi di coach Alimpijevic, CT della nazionale serba. TC: Solaini-Macchi."
+            },
+            {
+                "ora": "19:50",
+                "titolo": "Basket Room NBA",
+                "descrizione": "Il programma di approfondimento sulla pallacanestro statunitense dei professionisti, con video esclusivi, interviste e ospiti in studio."
+            },
+            {
+                "ora": "20:05",
+                "titolo": "Oltre La Maglia: 100 Anni Di Virtus Bologna",
+                "descrizione": "Bologna. - Oltre La Maglia: 100 Anni Di Virtus Bologna"
+            },
+            {
+                "ora": "20:25",
+                "titolo": "Maxima Roma - La Laguna Tenerife",
+                "descrizione": "Tenerife Eurocup. - La squadra di coach Cotelli ospita la prima in classifica del gruppo B. All'andata fini' 96-71 per la squadra delle Canarie finora sconfitta una sola volta in questa Eurocup. Telecronaca: Paolo Redi."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Sport Arena",
@@ -1940,22 +1940,12 @@
                 "descrizione": "Back In The Game"
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Sport Max",
         "categoria": "Sport",
         "programmi": [
-            {
-                "ora": "07:00",
-                "titolo": "Finals Barcellona Finale femminile",
-                "descrizione": "Premier Padel. - Seguiamo le gare del Premier Padel Major."
-            },
-            {
-                "ora": "08:55",
-                "titolo": "Fabregas - Il Como Da Champions",
-                "descrizione": "Festival dello Sport. - Festival Dello Sport"
-            },
             {
                 "ora": "09:20",
                 "titolo": "Hull City - Tottenham",
@@ -2005,19 +1995,24 @@
                 "ora": "19:50",
                 "titolo": "Zaynab Dosso",
                 "descrizione": "Back In The Game"
+            },
+            {
+                "ora": "20:05",
+                "titolo": "Grissinbon Extra Time",
+                "descrizione": "Grissinbon Extra Time"
+            },
+            {
+                "ora": "20:25",
+                "titolo": "Novara - Dresdner Sc",
+                "descrizione": "Champions League Femminile. - Terzo impegno europeo per Novara che ospita le tedesche del Dresdner. Tc Prini-Piccinini"
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Sport Mix",
         "categoria": "Sport",
         "programmi": [
-            {
-                "ora": "06:00",
-                "titolo": "Zebre - Munster",
-                "descrizione": "Championship. - Dallo Stadio Sergio Lanfranchi di Parma, Italia."
-            },
             {
                 "ora": "08:00",
                 "titolo": "Olimpia Milano - Reggio Emilia",
@@ -2072,24 +2067,19 @@
                 "ora": "21:55",
                 "titolo": "Blupadel",
                 "descrizione": "Lo sport e' rimasto sempre uguale, ma al contempo e' cambiato molto: si e' trasformato ed evoluto. I protagonisti del passato, affiancati da atleti di oggi e da giovani emergenti, spiegano come siano cambiate tecniche, materiali, attrezzature e regole."
+            },
+            {
+                "ora": "22:15",
+                "titolo": "Grissinbon Extra Time",
+                "descrizione": "Grissinbon Extra Time"
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Sport Golf",
         "categoria": "Sport",
         "programmi": [
-            {
-                "ora": "06:00",
-                "titolo": "DP World India Championship: Giorno 4",
-                "descrizione": "4 DP World Tour. - From Delhi Golf Club in Delhi, Delhi, India."
-            },
-            {
-                "ora": "09:00",
-                "titolo": "Ladies Italian Open",
-                "descrizione": "Dal Golf Club Milano a Monza, assistiamo al Buccellati Ladies Italian Open 2026."
-            },
             {
                 "ora": "09:30",
                 "titolo": "Speciale Golf Battle Twelve",
@@ -2139,9 +2129,19 @@
                 "ora": "00:10",
                 "titolo": "Nedbank Golf Challenge: Giorno 4",
                 "descrizione": "World Tour. - Dal Gary Player Country Club in Sudafrica."
+            },
+            {
+                "ora": "03:00",
+                "titolo": "Nexo Championship: Giorno 4",
+                "descrizione": "Tour. - From Trump International Golf Links in Scotland."
+            },
+            {
+                "ora": "22:00",
+                "titolo": "Sport 24 Today",
+                "descrizione": "Le notizie e i commenti del giorno, le anteprime e l'attualita' con servizi, commenti, interviste e collegamenti."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Sport 251",
@@ -2193,7 +2193,7 @@
                 "descrizione": "Basket Eurolega 2026/2027 Round 17. Dalle ore 20:15"
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Sport 252",
@@ -2245,7 +2245,7 @@
                 "descrizione": "Basket Eurolega 2026/2027 Round 17. Dalle ore 20:15"
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Sport 253",
@@ -2312,7 +2312,7 @@
                 "descrizione": "Alla finale scudetto si affrontano di nuovo Juvecaserta e Olimpia Milano. La partita del dentro o fuori, della vittoria tanto agognata oppure dell'oblio."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Sport 254",
@@ -2379,7 +2379,7 @@
                 "descrizione": "Alla finale scudetto si affrontano di nuovo Juvecaserta e Olimpia Milano. La partita del dentro o fuori, della vittoria tanto agognata oppure dell'oblio."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Sport 255",
@@ -2446,7 +2446,7 @@
                 "descrizione": "Alla finale scudetto si affrontano di nuovo Juvecaserta e Olimpia Milano. La partita del dentro o fuori, della vittoria tanto agognata oppure dell'oblio."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Sport 256",
@@ -2513,7 +2513,7 @@
                 "descrizione": "Alla finale scudetto si affrontano di nuovo Juvecaserta e Olimpia Milano. La partita del dentro o fuori, della vittoria tanto agognata oppure dell'oblio."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Sport 257",
@@ -2580,7 +2580,7 @@
                 "descrizione": "Alla finale scudetto si affrontano di nuovo Juvecaserta e Olimpia Milano. La partita del dentro o fuori, della vittoria tanto agognata oppure dell'oblio."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Sport 258",
@@ -2647,7 +2647,7 @@
                 "descrizione": "Alla finale scudetto si affrontano di nuovo Juvecaserta e Olimpia Milano. La partita del dentro o fuori, della vittoria tanto agognata oppure dell'oblio."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Sport 259",
@@ -2714,17 +2714,12 @@
                 "descrizione": "Alla finale scudetto si affrontano di nuovo Juvecaserta e Olimpia Milano. La partita del dentro o fuori, della vittoria tanto agognata oppure dell'oblio."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Cinema Uno",
         "categoria": "Cinema",
         "programmi": [
-            {
-                "ora": "06:50",
-                "titolo": "La verità è che non gli piaci abbastanza",
-                "descrizione": "Gigi è cresciuta con la convinzione che il maschio in amore agisca secondo delle logiche incomprensibili alle donne e di conseguenza tende a interpretare comportamenti, segnali e silenzi dei ragazzi che frequenta. A illuminarla sulla questione sarà il migliore amico di Conor, l'uomo che l'ha appena scaricata perché segretamente innamorato di un'altra."
-            },
             {
                 "ora": "09:05",
                 "titolo": "Quelli che mi vogliono morto",
@@ -2779,19 +2774,19 @@
                 "ora": "02:40",
                 "titolo": "Madame Web",
                 "descrizione": "\"Nel frattempo, in un altro universo..."
+            },
+            {
+                "ora": "04:40",
+                "titolo": "The Rock",
+                "descrizione": "The Rock veniva chiamata la prigione di Alcatraz, chiusa nel 1963. La leggenda racconta che mai un solo detenuto sia riuscito a evadere da quella \"rocca\" situata proprio nel mezzo della baia di San Francisco. È proprio in quella prigione, divenuta meta turistica, che un generale dei marines (Harris) nasconde tre missili con testate di gas nervino: vuole protestare per come il governo ha trattato i reduci del Vietnam. Se non gli daranno un centinaio di milioni di dollari farà esplodere i missili su San Francisco. A risolvere la situazione vengono chiamati un chimico (Cage) e un ex agente inglese (Connery), l'unico detenuto che sia riuscito, trent'anni prima, a evadere da Alcatraz. Complice un certo pentimento del generale, i due riescono nell'impresa."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Cinema Collection",
         "categoria": "Cinema",
         "programmi": [
-            {
-                "ora": "06:45",
-                "titolo": "Tre fratelli e un bebè",
-                "descrizione": "Tre fratelli sono sorpresi quando si trovano costretti ad accudire un bambino durante le vacanze, durante il viaggio iniziano a ricostruire i loro rapporti di fratelli mentre riscoprono il loro amore per il Natale."
-            },
             {
                 "ora": "08:20",
                 "titolo": "Innamorarsi",
@@ -2846,19 +2841,19 @@
                 "ora": "22:45",
                 "titolo": "Serendipity - Quando l'amore è magia",
                 "descrizione": "New York, periodo natalizio. In un'indaffarata giornata di shopping invernale, Jonathan Trager incontra Sara Thomas mentre entrambi cercano di comprare lo stesso paio di guanti. I due trascorrono le ore successive passeggiando insieme per Manhattan e chiacchierando, sentendo una mutua attrazione. Alla fine della giornata, Jonathan le suggerisce di scambiarsi i numeri telefonici, ma Sara rifiuta, proponendo che sia il fato a guidare il loro futuro. Se sono destinati a stare insieme troveranno il modo di rientrare l'uno nella vita dell'altra..."
+            },
+            {
+                "ora": "00:20",
+                "titolo": "The Amazing Mr. Blunden",
+                "descrizione": "Una grande avventura si prospetta per gli adolescenti londinesi Lucy e Jamie Allen quando un misterioso vecchio, Mr. Blunden, offre alla loro mamma la possibilità di essere la custode di una decadente casa di campagna, possibilmente infestata dai fantasmi. Giunti a destinazione, Lucy e Jamie hanno uno strano incontro con una coppia di bambini pallidi e spettrali, Sara e Georgie Latimer. Ben presto, però, si scopre che non si tratta di fantasmi: i due hanno viaggiato nel tempo per supplicare gli Allen di aiutarli a non essere uccisi dai malvagi signori Wickens. Jamie e Lucy si ritroveranno così a dover tornare nel 1821 per salvare i loro due nuovi amici e redimere il pentito Mr. Blunden."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Cinema Stories",
         "categoria": "Cinema",
         "programmi": [
-            {
-                "ora": "07:35",
-                "titolo": "Georgetown",
-                "descrizione": "Ulrich Mott è un tedesco che ha fatto fortuna negli Stati Uniti, prima sposando Elsa Brecht, celebre giornalista sua connazionale (che ha l'età per essere sua madre), poi facendosi un nome all'interno della comunità diplomatica di Washington D.C. Ulrich e Elsa abitano in una bella brownstone nel cuore del quartiere chic Georgetown, con grande disappunto della figlia della donna, Amanda, docente di Diritto costituzionale all'Università di Harvard in rotta con il \"patrigno\" suo coetaneo."
-            },
             {
                 "ora": "09:20",
                 "titolo": "Snowden",
@@ -2913,19 +2908,19 @@
                 "ora": "00:30",
                 "titolo": "Non così vicino",
                 "descrizione": "Dopo la morte della moglie, Otto, un sessantenne scorbutico e cocciuto, è costretto a lasciare il lavoro che ha svolto per quasi quarant'anni e per questo comincia a pensare di farla finita. Ogni suo tentativo di uccidersi, però, viene sventato o mandato a monte dalle intromissioni dei suoi nuovi vicini, esuberanti e chiassosi, con cui poco per volta finisce per fare amicizia."
+            },
+            {
+                "ora": "22:45",
+                "titolo": "Serendipity - Quando l'amore è magia",
+                "descrizione": "New York, periodo natalizio. In un'indaffarata giornata di shopping invernale, Jonathan Trager incontra Sara Thomas mentre entrambi cercano di comprare lo stesso paio di guanti. I due trascorrono le ore successive passeggiando insieme per Manhattan e chiacchierando, sentendo una mutua attrazione. Alla fine della giornata, Jonathan le suggerisce di scambiarsi i numeri telefonici, ma Sara rifiuta, proponendo che sia il fato a guidare il loro futuro. Se sono destinati a stare insieme troveranno il modo di rientrare l'uno nella vita dell'altra..."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Cinema Family",
         "categoria": "Cinema",
         "programmi": [
-            {
-                "ora": "07:20",
-                "titolo": "Rock Dog 3",
-                "descrizione": "Dopo aver girato il mondo, Bodi si prende una pausa e torna al suo villaggio, dove ora pecore e lupi vivono in armonia. Quando scopre che il gruppo femminile K-9 non sa chi sia la leggenda del rock Angus Scattergood, sente il dovere di partecipare al concorso musicale \"Batti il mio ritmo” per ispirare una nuova generazione di rock star. Ma, dopo essersi unito allo spettacolo, Bodi si rende presto conto di aver fatto il passo più lungo della gamba, ritrovandosi a essere da un giorno all’altro una celebrità della tv."
-            },
             {
                 "ora": "08:50",
                 "titolo": "Sing 2 - Sempre più forte",
@@ -2980,19 +2975,19 @@
                 "ora": "02:05",
                 "titolo": "A spasso col panda - Missione Bebé",
                 "descrizione": "È passato un po’ di tempo da quando l’orso Mic Mic e Oscar sono tornati dalla loro ultima e incredibile avventura. Ora il loro acerrimo nemico Vulture sta escogitando un nuovo piano diabolico per sabotare la consegna del cucciolo di Grizzly al suo avversario alle elezioni presidenziali americane; Mic Mic, Oscar, l'adolescente Panda e Cicogna si lanciano così in un'altra grande missione mentre cavalcano uno zeppelin per riportare Grizzly ai suoi legittimi genitori. Dovranno inoltre salvare le elezioni americane e l'intero continente dal vulcano in eruzione."
+            },
+            {
+                "ora": "03:40",
+                "titolo": "10 Lives - Un Gatto Fortunato",
+                "descrizione": "Il film vede protagonista un gatto che fa di tutto per ottenere una vita in più dopo aver esaurito le nove a sua disposizione. Beckett è un gatto viziato ed egoista che dà totalmente per scontata la fortuna che gli è capitata. Ma tutto sta per cambiare quando perde incautamente la sua ultima vita: implorando il guardiano del Paradiso, Beckett riesce a ottenere una nuova serie di vite, ma non sa che ciascuna di esse lo farà reincarnare in una specie animale diversa, ognuna delle quali gli insegnerà una preziosa lezione."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Cinema Action",
         "categoria": "Cinema",
         "programmi": [
-            {
-                "ora": "07:35",
-                "titolo": "The Rush: Corsa contro il tempo",
-                "descrizione": "Mentre sono impegnati in una corsa contro il tempo per portare a termine la consegna dell'unica speranza per salvare la vita di una bambina in pericolo, un ex soldato e il suo improbabile partner diventano il bersaglio di uno spietato cartello che tenta di ucciderli in tutti i modi."
-            },
             {
                 "ora": "09:25",
                 "titolo": "Face/Off - Due facce di un assassino",
@@ -3047,9 +3042,14 @@
                 "ora": "23:20",
                 "titolo": "Shoshana",
                 "descrizione": "Medio Oriente, fine anni '40. Sullo sfondo del nascente stato israeliano, Thomas Wilkin e Geoffrey Morton, due agenti della polizia britannica di stanza in Palestina, sono chiamati ad investigare su Avraham Stern, poeta e capo carismatico dell'ala oltranzista della sinistra in Israele."
+            },
+            {
+                "ora": "22:45",
+                "titolo": "Serendipity - Quando l'amore è magia",
+                "descrizione": "New York, periodo natalizio. In un'indaffarata giornata di shopping invernale, Jonathan Trager incontra Sara Thomas mentre entrambi cercano di comprare lo stesso paio di guanti. I due trascorrono le ore successive passeggiando insieme per Manhattan e chiacchierando, sentendo una mutua attrazione. Alla fine della giornata, Jonathan le suggerisce di scambiarsi i numeri telefonici, ma Sara rifiuta, proponendo che sia il fato a guidare il loro futuro. Se sono destinati a stare insieme troveranno il modo di rientrare l'uno nella vita dell'altra..."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Cinema Suspense",
@@ -3116,17 +3116,12 @@
                 "descrizione": "Tormentata da un violento incubo ricorrente, Stefanie torna a casa dal college per rintracciare l'unica persona in grado di interrompere un ciclo mortale che coinvolge i membri della sua famiglia, e salvarli dalla macabra fine che inevitabilmente li attende."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Cinema Romance",
         "categoria": "Cinema",
         "programmi": [
-            {
-                "ora": "07:00",
-                "titolo": "Tumbledown",
-                "descrizione": "Jay invita il barista Nick a trascorrere un fine settimana nella casa di campagna che condivide con il compagno. Fra desiderio, droghe e alcol, il rapporto a tre prende una piega ossessiva e pericolosa."
-            },
             {
                 "ora": "08:50",
                 "titolo": "Un amore senza fine",
@@ -3181,19 +3176,19 @@
                 "ora": "04:30",
                 "titolo": "Programmazione da definire",
                 "descrizione": "I palinsesti sono in via di definizione da parte emittente"
+            },
+            {
+                "ora": "04:45",
+                "titolo": "L'amore che non muore",
+                "descrizione": "Negli anni ottanta, gli adolescenti Jackie e Clotaire vivono un turbolenta e appassionata storia d'amore nonostante le loro differenze di classe e d'indole. Uscito di prigione dopo avere scontato 12 anni per un crimine che non ha commesso, Clotaire cerca disperatamente di ricongiungersi con Jackie, ma lei ormai si è sposata e sembra aver voltato per sempre le spalle al loro passato insieme."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Cinema Drama",
         "categoria": "Cinema",
         "programmi": [
-            {
-                "ora": "07:10",
-                "titolo": "Un Film Fatto Per Bene",
-                "descrizione": "Le riprese del film di Franco Maresco su Carmelo Bene vengono bruscamente interrotte dopo l’ennesimo incidente sul set. A staccare la spina è il produttore Andrea Occhipinti, esasperato dai ciak infiniti e dai ripetuti ritardi. Dal canto suo, il regista di Belluscone e La mafia non è più quella di una volta accusa la produzione di “filmicidio”, facendo poi perdere le sue tracce. A cercare di ricucire lo strappo è un amico di Maresco, Umberto Cantone, che chiama a testimoni tutti coloro che hanno partecipato all’impresa, in un'indagine che è l'occasione per ripercorrere la personalità e le idee dell’autore più corrosivo e apocalittico del cinema italiano. E se intanto, lontano da tutto e da tutti, Maresco stesse ultimando il suo film, diventato “il solo modo per dare forma alla rabbia e all’orrore che provo per questo mondo di merda”?"
-            },
             {
                 "ora": "09:10",
                 "titolo": "A.I. - Intelligenza Artificiale",
@@ -3248,19 +3243,19 @@
                 "ora": "04:15",
                 "titolo": "Il Dono Piu' Prezioso",
                 "descrizione": "Il Povero Taglialegna e la Povera Taglialegna avevano perso un figlio e non potevano più averne. Fino al giorno in cui la donna, pregando il Dio del treno che passava attraverso i campi, trovò nella neve una neonata avvolta in un telo intessuto anche con fili d'oro. Era la più preziosa delle merci di quel convoglio: gettata fuori dal padre affinché si salvasse."
+            },
+            {
+                "ora": "05:35",
+                "titolo": "The Independent: Complotto per la Casa Bianca",
+                "descrizione": "Sono le ultime settimane delle elezioni presidenziali più importanti della storia. L'America è pronta a eleggere il suo primo presidente donna o il suo primo candidato indipendente. Una giovane giornalista idealista si allea con il suo idolo, il leggendario giornalista Nick Booker, per scoprire una cospirazione che mette nelle loro mani il destino delle elezioni e del Paese."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Cinema Comedy",
         "categoria": "Cinema",
         "programmi": [
-            {
-                "ora": "07:20",
-                "titolo": "I delitti del BarLume - E allora zumba!",
-                "descrizione": "Massimo è un ombroso barista, divorziato da poco, che si trova a indagare su alcuni delitti che avvengono nella sua cittadina toscana, Pineta. Il suo istinto d'investigatore trova sempre spunti in alcune conversazioni, che è costretto a sedare nel suo bar, ad opera di quattro arzilli vecchietti. Mentre indaga, Massimo si divide fra un amore per il commissario di polizia Vittoria Fusco, le vicende della sua barista Tiziana e la comparsa del suo fratellastro, Beppe."
-            },
             {
                 "ora": "09:00",
                 "titolo": "I delitti del BarLume - La briscola in cinque",
@@ -3315,19 +3310,19 @@
                 "ora": "00:55",
                 "titolo": "I delitti del Barlume - Non e' un paese per bimbi",
                 "descrizione": "Massimo è un ombroso barista, divorziato da poco, che si trova a indagare su alcuni delitti che avvengono nella sua cittadina toscana, Pineta. Il suo istinto d'investigatore trova sempre spunti in alcune conversazioni, che è costretto a sedare nel suo bar, ad opera di quattro arzilli vecchietti. Mentre indaga, Massimo si divide fra un amore per il commissario di polizia Vittoria Fusco, le vicende della sua barista Tiziana e la comparsa del suo fratellastro, Beppe."
+            },
+            {
+                "ora": "02:30",
+                "titolo": "I delitti del Barlume - Gatte da pelare",
+                "descrizione": "Massimo è un ombroso barista, divorziato da poco, che si trova a indagare su alcuni delitti che avvengono nella sua cittadina toscana, Pineta. Il suo istinto d'investigatore trova sempre spunti in alcune conversazioni, che è costretto a sedare nel suo bar, ad opera di quattro arzilli vecchietti. Mentre indaga, Massimo si divide fra un amore per il commissario di polizia Vittoria Fusco, le vicende della sua barista Tiziana e la comparsa del suo fratellastro, Beppe."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Uno",
         "categoria": "Intrattenimento",
         "programmi": [
-            {
-                "ora": "07:50",
-                "titolo": "Pete Wicks: Per amore dei cani",
-                "descrizione": "Pete incontra una cucciolata di cagnolini soprannominati 'Potato Pups', che sono stati trovati abbandonati in una scatola di patatine e aiuta il personale a lottare per salvarli."
-            },
             {
                 "ora": "08:45",
                 "titolo": "MasterChef Italia",
@@ -3382,19 +3377,19 @@
                 "ora": "20:10",
                 "titolo": "Foodish",
                 "descrizione": "Joe Bastianich e Alessandro Onnis alla ricerca dei Malloreddus più Foodish di Nuoro"
+            },
+            {
+                "ora": "21:15",
+                "titolo": "MasterChef Italia",
+                "descrizione": "Torna MasterChef Italia con la sedicesima stagione: nuovi aspiranti chef sono pronti a mettersi alla prova per conquistare il sogno della cucina."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Atlantic",
         "categoria": "Intrattenimento",
         "programmi": [
-            {
-                "ora": "07:55",
-                "titolo": "The Day of the Jackal",
-                "descrizione": "Lo Sciacallo, un uomo dai mille volti, uno spietato assassino celebre per essere assolutamente infallibile nel suo lavoro, si ritrova ora nel mirino dei servizi segreti inglesi."
-            },
             {
                 "ora": "08:55",
                 "titolo": "Avvocato Ligas",
@@ -3449,24 +3444,19 @@
                 "ora": "17:05",
                 "titolo": "The Blacklist",
                 "descrizione": "Raymond “Red” Reddington (interpretato da James Spader) è un genio del crimine internazionale ricercato dalle polizie di tutto il mondo e si presenta improvvisamente nel quartier generale dell’FBI per costituirsi: per salvarsi da pene carcerarie che lo chiuderebbero a vita in prigione, offre il suo aiuto per catturare i nomi contenuti in una sua speciale black list dove sarebbero contenuti i contatti dei più pericolosi terroristi in circolazione, criminali dalle mille false identità sconosciuti e imprendibili per la stessa FBI. Reddington pone una condizione alla sua offerta d’aiuto: darà informazioni solo a Elizabeth Keen (Megan Boone), una giovane profiler dell’FBI assunta da un giorno all’intelligence, che sarà catapultata al centro di un torbido intrigo."
+            },
+            {
+                "ora": "17:55",
+                "titolo": "Chicago P.D.",
+                "descrizione": "La serie racconta le vicende del Distretto 21 del Dipartimento di Polizia di Chicago, composto da due gruppi differenti: l'Unità di pattuglia, che vigila le pericolose strade della città, e l'Unità di Intelligence, che combatte il crimine organizzato, il traffico di droga e si occupa dei casi di omicidio più complessi."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Serie",
         "categoria": "Intrattenimento",
         "programmi": [
-            {
-                "ora": "08:20",
-                "titolo": "Chicago Med\",\"prima\":true,\"description\":\"Medical drama spinoff di Chicago Fire sulle vite dello staff di uno degli ospedali più indaffarato della città: un'esplosione di emergenze, mediche e umane, invadono il pronto soccorso giornalmente e l'unico baluardo contro il caos imperante è il team di medici e infermieri che lottano quotidianamente per salvare le vite che finiscono nelle loro mani.\",\"durata\":45,\"genre\":\"Dramma\",\"category\":\"Serie TV\",\"image\":\"https://image.tmdb.org/t/p/w300/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg\",\"episode_number\":3,\"series_number\":12,\"ac\":[{\"n\":\"Steven Weber\",\"i\":\"8FtkapenCOpe39eE1sQus5WLWAq.jpg\",\"c\":\"Dr. Dean Archer\",\"u\":\"t\"},{\"n\":\"Jessy Schram\",\"i\":\"971zERWs0pz6CeCmQAG6SQuBrkR.jpg\",\"c\":\"Dr. Hannah Asher\",\"u\":\"t\"},{\"n\":\"Luke Mitchell\",\"i\":\"gwG06fukGZ5BT7YoRQc0GT0CJeM.jpg\",\"c\":\"Dr. Mitchell 'Mitch' Ripley\",\"u\":\"t\"},{\"n\":\"Sarah Ramos\",\"i\":\"sx58FcjU6JZtU2fUt1GpjrwtxwM.jpg\",\"c\":\"Dr. Caitlin Lenox\",\"u\":\"t\"},{\"n\":\"Darren Barnet\",\"i\":\"z3hQP19QgHsKZ4j0sXNzrhScDMO.jpg\",\"c\":\"Dr. John Frost\",\"u\":\"t\"},{\"n\":\"S. Epatha Merkerson\",\"i\":\"pXCmHxrWzlv1kPZSxJXFM45QgOP.jpg\",\"c\":\"Sharon Goodwin\",\"u\":\"t\"},{\"n\":\"Oliver Platt\",\"i\":\"ipBzOzgWRdxxYoM5xNN1cfenFaC.jpg\",\"c\":\"Dr. Daniel Charles\",\"u\":\"t\"},{\"n\":\"Marlyne Barrett\",\"i\":\"36eZc9EKXWjJcYhdYWjIXQ3Stwb.jpg\",\"c\":\"Maggie Lockwood\",\"u\":\"t\"},{\"n\":\"Nick Gehlfuss\",\"i\":\"4mjZAocnsGGWz9bYTu5STYAgzUb.jpg\",\"c\":\"Dr. Will Halstead\",\"u\":\"t\"},{\"n\":\"Lorena Diaz\",\"i\":\"e88n2odiAJ5dj8RaN9Zia0PP994.jpg\",\"c\":\"Nurse Doris\",\"u\":\"t\"}],\"director\":\"ND\",\"bk\":\"https://image.tmdb.org/t/p/w780/fFgVoJuSBewZWlzgaoUWGm8MvD4.jpg\",\"inizio\":\"2026-12-16T05:05:00.000Z\",\"fine\":\"2026-12-16T05:50:00.000Z\",\"rating\":\"4,1\",\"condividi\":\"$undefined\",\"year\":\"2026\",\"pr\":\"Stati Uniti\",\"tiEp\":\"They Call Me Ms. Goodwin\",\"trEp\":null},{\"id\":\"zZsZE4qkQgta\",\"title\":\"Chicago Fire\",\"prima\":true,\"description\":\"$26\",\"durata\":45,\"genre\":\"Dramma\",\"category\":\"Serie TV\",\"image\":\"https://image.tmdb.org/t/p/w300/mqwUwexSSiBGC9qGgu38tKczFn.jpg\",\"episode_number\":3,\"series_number\":15,\"ac\":[{\"n\":\"Taylor Kinney\",\"i\":\"lOYVNwhlvah02OnrGIZkFpyr4Wf.jpg\",\"c\":\"Kelly Severide\",\"u\":\"t\"},{\"n\":\"David Eigenberg\",\"i\":\"3JOY715n7Low0Y1a9YZAzhNjvZM.jpg\",\"c\":\"Christopher Herrmann\",\"u\":\"t\"},{\"n\":\"Christian Stolte\",\"i\":\"hE460cJmuckGHWKGdSgmPxD9ixY.jpg\",\"c\":\"Randy 'Mouch' McHolland\",\"u\":\"t\"},{\"n\":\"Miranda Rae Mayo\",\"i\":\"dvCagUBHBNGwsozC8KS3tFPtCcj.jpg\",\"c\":\"Stella Kidd\",\"u\":\"t\"},{\"n\":\"Hanako Greensmith\",\"i\":\"bm5JcCwJpTfyGlJQxx6wZysKu2n.jpg\",\"c\":\"Violet Mikami\",\"u\":\"t\"},{\"n\":\"Jocelyn Hudon\",\"i\":\"quI2sUAc3opQ3Bb2H2OMHEMchGf.jpg\",\"c\":\"Paramedic Lyla 'Lizzie' Novak\",\"u\":\"t\"},{\"n\":\"Brandon Larracuente\",\"i\":\"fpyAr0bxgSsmNXkDUeg1ASEjU7n.jpg\",\"c\":\"Salvador 'Sal' Vasquez\",\"u\":\"t\"},{\"n\":\"Da'Vinchi\",\"i\":\"9CHXT3NKUZDPUyNMkwDj5zLMUTT.jpg\",\"c\":\"Marcus Burke\",\"u\":\"t\"},{\"n\":\"Joe Miñoso\",\"i\":\"je6BoStc1WicNZQNJWSrf0kNhAG.jpg\",\"c\":\"Joe Cruz\",\"u\":\"t\"},{\"n\":\"Randy Flagler\",\"i\":\"qCv65XyEg3qQt7rHwiqh55FsqQL.jpg\",\"c\":\"Harold Capp\",\"u\":\"t\"}],\"director\":\"ND\",\"bk\":\"https://image.tmdb.org/t/p/w780/otaBZzLIqrKdXcovbAvVONJCnb4.jpg\",\"inizio\":\"2026-12-16T05:50:00.000Z\",\"fine\":\"2026-12-16T06:35:00.000Z\",\"rating\":\"4,2025\",\"condividi\":\"$undefined\",\"year\":\"2026\",\"pr\":\"Stati Uniti\",\"tiEp\":\"Take the Hit\",\"trEp\":null},{\"id\":\"jOjb4iXxhG2o\",\"title\":\"Chicago P.D.\",\"prima\":true,\"description\":\"La serie racconta le vicende del Distretto 21 del Dipartimento di Polizia di Chicago, composto da due gruppi differenti: l'Unità di pattuglia, che vigila le pericolose strade della città, e l'Unità di Intelligence, che combatte il crimine organizzato, il traffico di droga e si occupa dei casi di omicidio più complessi.\",\"durata\":45,\"genre\":\"Crime Dramma\",\"category\":\"Serie TV\",\"image\":\"https://image.tmdb.org/t/p/w300/w7R4ooo2IbOfBKOoMDwaiMGsNQf.jpg\",\"episode_number\":3,\"series_number\":14,\"ac\":[{\"n\":\"Jason Beghe\",\"i\":\"hrTwOPWek7nkPJgFhh6inFu7vSS.jpg\",\"c\":\"Hank Voight\",\"u\":\"t\"},{\"n\":\"Marina Squerciati\",\"i\":\"j8OI9j2HUnKCIWgu8DBn7Mm3ryl.jpg\",\"c\":\"Kim Burgess\",\"u\":\"t\"},{\"n\":\"Patrick John Flueger\",\"i\":\"gfUmEGjAUwXJOJs0YekWx8aV2ZP.jpg\",\"c\":\"Adam Ruzek\",\"u\":\"t\"},{\"n\":\"Benjamin Levy Aguilar\",\"i\":\"gD36ZUV6enndS1MvWlApmSsFT7z.jpg\",\"c\":\"Officer Dante Torres\",\"u\":\"t\"},{\"n\":\"Arienne Mandi\",\"i\":\"sQ57ecBQs1mkB1L3AEBnq9xJixz.jpg\",\"c\":\"Officer Eva Imani\",\"u\":\"t\"},{\"n\":\"Amy Morton\",\"i\":\"2qLHQpxvFMlMKf7qeBKGRTsJF4S.jpg\",\"c\":\"Trudy Platt\",\"u\":\"t\"},{\"n\":\"LaRoyce Hawkins\",\"i\":\"vdBrE8uJNo8u0HZKudnctQ6gdOx.jpg\",\"c\":\"Kevin Atwater\",\"u\":\"t\"},{\"n\":\"Jesse Lee Soffer\",\"i\":\"gVEaHfRNwChrtdGdgPLcFg6MLFI.jpg\",\"c\":\"Jay Halstead\",\"u\":\"t\"},{\"n\":\"Tracy Spiridakos\",\"i\":\"2OOEob2qdh8Mhvt5vV1RdLyZD4L.jpg\",\"c\":\"Hailey Upton\",\"u\":\"t\"},{\"n\":\"Jon Seda\",\"i\":\"4Wwgtvieu2j4f6AHqUMgnDFufa5.jpg\",\"c\":\"Antonio Dawson\",\"u\":\"t\"}],\"director\":\"ND\",\"bk\":\"https://image.tmdb.org/t/p/w780/18KSsDgcGQds7yOMC6MVRTbVJwt.jpg\",\"inizio\":\"2026-12-16T06:35:00.000Z\",\"fine\":\"2026-12-16T07:20:00.000Z\",\"rating\":\"4,209\",\"condividi\":\"$undefined\",\"year\":\"2026\",\"pr\":\"Stati Uniti\",\"tiEp\":null,\"trEp\":null},{\"id\":\"xvwDdQQnqIUw\",\"title\":\"Speciale: Nord Sud Ovest Est, Extended",
-                "descrizione": "Un racconto corale dietro le quinte della serie. Attori, registi e capi reparto svelano il set, le scelte creative e il successo del progetto (Versione Extended)."
-            },
-            {
-                "ora": "08:50",
-                "titolo": "Station 19",
-                "descrizione": "La serie segue un gruppo di vigili del fuoco di Seattle presso la Stazione 19, nelle loro vite personali e professionali."
-            },
             {
                 "ora": "09:35",
                 "titolo": "Station 19",
@@ -3516,29 +3506,24 @@
                 "ora": "16:35",
                 "titolo": "I Cavalieri dello zodiaco",
                 "descrizione": "La Terra e' sull'orlo di una gravissima crisi geografica e politica: mentre forti terremoti scuotono la superficie, si e' innescata una spirale di violenza. Intanto nella citta' di Nuova Luxor comincia la Guerra Galattica, torneo al quale partecipano i Cavalieri dello Zodiaco."
+            },
+            {
+                "ora": "17:00",
+                "titolo": "Station 19",
+                "descrizione": "La serie segue un gruppo di vigili del fuoco di Seattle presso la Stazione 19, nelle loro vite personali e professionali."
+            },
+            {
+                "ora": "17:50",
+                "titolo": "Station 19",
+                "descrizione": "La serie segue un gruppo di vigili del fuoco di Seattle presso la Stazione 19, nelle loro vite personali e professionali."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Investigation",
         "categoria": "Intrattenimento",
         "programmi": [
-            {
-                "ora": "07:40",
-                "titolo": "Speciale - I delitti del Barlume - Le nuove storie",
-                "descrizione": "Una giornata sul set con il cast tra prove, risate, aneddoti e retroscena che raccontano il mondo del Barlume e i nuovi misteri da risolvere"
-            },
-            {
-                "ora": "08:00",
-                "titolo": "Le indagini di Sister Boniface",
-                "descrizione": "Ambientata nella Gran Bretagna degli anni '60, la serie segue le avventure di una suora che, oltre ai suoi compiti di religiosa e di enologa al convento, e' una scienziata forense che aiuta la polizia."
-            },
-            {
-                "ora": "08:50",
-                "titolo": "Le indagini di Sister Boniface",
-                "descrizione": "Ambientata nella Gran Bretagna degli anni '60, la serie segue le avventure di una suora che, oltre ai suoi compiti di religiosa e di enologa al convento, e' una scienziata forense che aiuta la polizia."
-            },
             {
                 "ora": "09:45",
                 "titolo": "La signora in giallo",
@@ -3583,29 +3568,29 @@
                 "ora": "17:45",
                 "titolo": "Law & Order: Special Victims Unit",
                 "descrizione": "Le indagini dell'Unità Vittime Speciali, una nuova squadra speciale della Polizia di New York che si occupa di crimini a sfondo sessuale. In ogni episodio si segue da una parte l'attività investigativa attuata dalla squadra e dall'altra l'aspetto giudiziario con l'iniziativa processuale condotta dalla procura distrettuale."
+            },
+            {
+                "ora": "18:30",
+                "titolo": "Law & Order: Special Victims Unit",
+                "descrizione": "Le indagini dell'Unità Vittime Speciali, una nuova squadra speciale della Polizia di New York che si occupa di crimini a sfondo sessuale. In ogni episodio si segue da una parte l'attività investigativa attuata dalla squadra e dall'altra l'aspetto giudiziario con l'iniziativa processuale condotta dalla procura distrettuale."
+            },
+            {
+                "ora": "19:20",
+                "titolo": "Delitti in Paradiso",
+                "descrizione": "La serie si svolge nella splendida cornice di una piccola isola caraibica, Saint-Marie, dove il poliziotto Richard Poole, britannico doc, viene inviato per risolvere un misterioso omicidio.Poole si ritrova in una fatiscente stazione di polizia a lavorare con una nuova partner, la brillante Camille Bordey, in un ambiente totalmente diverso da tutto ciò a cui lui è abituato. Lui è un tipo da giacca, cravatta e mocassini... in spiaggia. Nonostante ciò, pur essendo assolutamente un pesce fuor d'acqua in questo paradiso terrestre, si dimostrerà all’altezza di risolvere ogni caso che si presenterà di episodio in episodio."
+            },
+            {
+                "ora": "20:20",
+                "titolo": "Agatha Christie's Tommy & Tuppence",
+                "descrizione": "La scomparsa di una collana di perle trascina Tommy e Tuppence nel mondo del teatro, dove scandali, ambizioni e omicidi si intrecciano."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Crime",
         "categoria": "Intrattenimento",
         "programmi": [
-            {
-                "ora": "07:40",
-                "titolo": "Court Cam: processi in diretta",
-                "descrizione": "S3 Ep32 di 32 Un giudice eroe - Un giudice domina un delinquente con le proprie mani, un gestore di zoo ribelle affronta i suoi ex dipendenti in aula."
-            },
-            {
-                "ora": "08:05",
-                "titolo": "Court Cam: processi in diretta",
-                "descrizione": "S3 Ep40 di 40 Il cowboy nudo - Il Cowboy Nudo affronta momenti difficili in Florida e il corpo di sicurezza di un'aula deve contenere un imputato fuori controllo."
-            },
-            {
-                "ora": "08:30",
-                "titolo": "Blood detectives - Legami di...",
-                "descrizione": "S3 Ep12 di 20 La recluta e il delitto - Il corpo Pamela Cahanes viene ritrovato in un parcheggio abbandonato vicino al centro di addestramento della marina militare."
-            },
             {
                 "ora": "09:25",
                 "titolo": "Murder Suspect",
@@ -3650,24 +3635,29 @@
                 "ora": "17:35",
                 "titolo": "Cold Case - La verita' del...",
                 "descrizione": "S1 Ep7 di 10 La firma del DNA - Nel 1981, Linda Slaten, 31 anni, viene brutalmente strangolata nella sua casa in Florida. Il caso si complica quando un riscontro del DNA rivela il lato oscuro."
+            },
+            {
+                "ora": "18:25",
+                "titolo": "Murder Suspect",
+                "descrizione": "S1 Ep5 di 5 Omicidio tra le fiamme - Un uomo viene aggredito brutalmente nella sua abitazione e lasciato morire in un incendio."
+            },
+            {
+                "ora": "19:20",
+                "titolo": "Il mio primo giorno in prigione",
+                "descrizione": "S1 Ep3 di 16 Compleanni, sbronze e cauzioni - Il figlio di un vice sceriffo e' accusato di aver rubato il cane che accudiva."
+            },
+            {
+                "ora": "20:10",
+                "titolo": "Sei in arresto!",
+                "descrizione": "S2 Ep11 di 20 Patatine pericolose - Da una chiamata al 911 per patatine fredde che porta a un'accusa di omicidio, a un fuggitivo preso sul WC, fino a un anziano...rapinatore di banca!"
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Adventure",
         "categoria": "Intrattenimento",
         "programmi": [
-            {
-                "ora": "07:50",
-                "titolo": "La grande onda",
-                "descrizione": "Ep1 di 6 L'uragano Epsilon - A Nazare', la stagione 20-21 del surf inizia con un'enorme ondata causata dall'uragano Epsilon: la posta in gioco e' alta e i surfisti lottano per battere il record."
-            },
-            {
-                "ora": "08:50",
-                "titolo": "La grande onda",
-                "descrizione": "Ep2 di 6 Caos tra le onde - I surfisti si sfidano onda dopo onda, ma a Nazare' l'inizio della stagione precipita nel caos quando viene dichiarato il divieto di surf per problemi di sicurezza."
-            },
             {
                 "ora": "09:45",
                 "titolo": "Full Custom Garage: Macchine da urlo",
@@ -3717,29 +3707,24 @@
                 "ora": "17:05",
                 "titolo": "Chasing Monsters: A caccia di mostri",
                 "descrizione": "Nel cuore dell'Amazzonia, Cyril Chaquet aiuta una squadra di scienziati a studiare una creatura che ha un meccanismo di difesa letale: l'anguilla elettrica."
+            },
+            {
+                "ora": "17:55",
+                "titolo": "Chasing Monsters: A caccia di mostri",
+                "descrizione": "Sul Rio Parana, nel nord dell'Argentina, innumerevoli pescatori sono stati violentemente trascinati in acqua da creature non identificate. Cyril si avventura sempre più a fondo nelle paludi piene di caimani e piranha per indagare sulle sparizioni."
+            },
+            {
+                "ora": "18:45",
+                "titolo": "Ingegneria degli Epic Fail",
+                "descrizione": "Dai più tragici a quelli più comici, sveliamo i più incredibili fallimenti ingegneristici del nostro tempo."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "MTV",
         "categoria": "Intrattenimento",
         "programmi": [
-            {
-                "ora": "07:15",
-                "titolo": "Catfish: False Identita'",
-                "descrizione": "Ep97 di 100 Mohammed e Ashley - Mohammed chiama lo staff di Catfish e non appena gli mostra la sua foto, Nev e Kamie hanno notizie scioccanti!"
-            },
-            {
-                "ora": "08:00",
-                "titolo": "Catfish: False Identita'",
-                "descrizione": "Ep98 di 100 Joey e Marrissa - Joey pensava di aver finalmente trovato la donna perfetta online, ma l'unica cosa che è cambiata è il suo conto in banca, che Marrissa ha quasi svuotato!"
-            },
-            {
-                "ora": "08:50",
-                "titolo": "Teen Mom 2",
-                "descrizione": "Ep14 di 18 - Kailyn si prepara ad avere il quarto figlio, Jade e' sempre piu' frustrata per il futuro di suo figlio, mentre Briana e Devoin litigano per questioni economiche."
-            },
             {
                 "ora": "09:35",
                 "titolo": "Teen Mom 2",
@@ -3784,34 +3769,29 @@
                 "ora": "15:40",
                 "titolo": "Ridiculousness: Veri American Idiots",
                 "descrizione": "Ep40 di 42 - In questa puntata Rob e Steelo sono affiancati da Lolo Wood."
+            },
+            {
+                "ora": "16:05",
+                "titolo": "Ridiculousness: Veri American Idiots",
+                "descrizione": "Ep1 di 42 Sterling e Nina Agdal XLII - Rob, Steelo e Nina Agdal diventano assolutamente SOCCER'D IN THE FACE e si versano il caffè in CAFFEINE FREE."
+            },
+            {
+                "ora": "16:30",
+                "titolo": "Ridiculousness: Veri American Idiots",
+                "descrizione": "Lo show di MTV che mixa i piu' divertenti video amatoriali su internet in un unico esilarante episodio."
+            },
+            {
+                "ora": "16:55",
+                "titolo": "Ridiculousness: Veri American Idiots",
+                "descrizione": "Ep8 di 42 - Lo show presentato da Rob Dyrdek, insieme alle celebrities Sterling Steelo Brim e Chanel West Coast che mostra video amatoriali trovati in internet."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Comedy Central",
         "categoria": "Intrattenimento",
         "programmi": [
-            {
-                "ora": "07:55",
-                "titolo": "Frasier",
-                "descrizione": "Dopo molti anni trascorsi al bar \"Cheers"
-            },
-            {
-                "ora": "08:20",
-                "titolo": "Frasier",
-                "descrizione": "Dopo molti anni trascorsi al bar \"Cheers"
-            },
-            {
-                "ora": "08:40",
-                "titolo": "Frasier",
-                "descrizione": "Dopo molti anni trascorsi al bar \"Cheers"
-            },
-            {
-                "ora": "09:00",
-                "titolo": "Frasier",
-                "descrizione": "Dopo molti anni trascorsi al bar \"Cheers"
-            },
             {
                 "ora": "09:25",
                 "titolo": "Frasier",
@@ -3851,29 +3831,34 @@
                 "ora": "12:10",
                 "titolo": "Spin City",
                 "descrizione": "Il maniaco del lavoro Mike Flaherty è il vicesindaco di New York City, che serve come stratega chiave del sindaco Randall Winston e gestore tanto necessario. Mike gestisce la città con l'aiuto del suo strampalato staff: un addetto stampa ansioso e insicuro; un capo di stato maggiore sessista e maleducato; un attivista gay impeccabilmente curato che gestisce gli affari delle minoranze; un contabile acuto ed efficiente, pazzo per gli uomini; e un giovane scrittore di discorsi idealista. Come Mike, sono tutti professionalmente capaci ma sfidati personalmente."
+            },
+            {
+                "ora": "12:35",
+                "titolo": "Spin City",
+                "descrizione": "Il maniaco del lavoro Mike Flaherty è il vicesindaco di New York City, che serve come stratega chiave del sindaco Randall Winston e gestore tanto necessario. Mike gestisce la città con l'aiuto del suo strampalato staff: un addetto stampa ansioso e insicuro; un capo di stato maggiore sessista e maleducato; un attivista gay impeccabilmente curato che gestisce gli affari delle minoranze; un contabile acuto ed efficiente, pazzo per gli uomini; e un giovane scrittore di discorsi idealista. Come Mike, sono tutti professionalmente capaci ma sfidati personalmente."
+            },
+            {
+                "ora": "13:00",
+                "titolo": "Papà a tempo pieno",
+                "descrizione": "Quando la moglie Andi decide di riavviare la sua carriera professionale, Adam è costretto a passare più tempo a casa e assumersi maggiori responsabilità nell'accudire i loro tre figli piccoli."
+            },
+            {
+                "ora": "13:20",
+                "titolo": "Papà a tempo pieno",
+                "descrizione": "Quando la moglie Andi decide di riavviare la sua carriera professionale, Adam è costretto a passare più tempo a casa e assumersi maggiori responsabilità nell'accudire i loro tre figli piccoli."
+            },
+            {
+                "ora": "13:40",
+                "titolo": "The Exes",
+                "descrizione": "Tre uomini divorziati vanno a vivere insieme in un appartamento situato proprio di fronte a quello di Holly, la loro avvocato divorzista e padrona di casa."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Arte",
         "categoria": "Documentari",
         "programmi": [
-            {
-                "ora": "07:20",
-                "titolo": "33 giri Italian masters",
-                "descrizione": "Ep7 di 7 Franco Battiato - La voce del padrone - Ci sono album che hanno segnato la storia della musica italiana. Andiamo alla scoperta dei loro segreti. Davanti ai mixer ospiti d'eccezione commenteranno le tracce."
-            },
-            {
-                "ora": "08:05",
-                "titolo": "33 giri Italian masters",
-                "descrizione": "Ep7 di 7 Franco Battiato - La voce del padrone - Ci sono album che hanno segnato la storia della musica italiana. Andiamo alla scoperta dei loro segreti. Davanti ai mixer ospiti d'eccezione commenteranno le tracce."
-            },
-            {
-                "ora": "08:55",
-                "titolo": "33 giri Italian masters",
-                "descrizione": "Ep3 di 7 Ivan Graziani - Pigro - Ci sono album che hanno segnato la storia della musica italiana: riapriamo i nastri originali delle canzoni alla scoperta dei loro segreti. Ospiti d'eccezione commenteranno le tracce."
-            },
             {
                 "ora": "09:45",
                 "titolo": "Spirituality: Alla scoperta di...",
@@ -3918,24 +3903,29 @@
                 "ora": "18:00",
                 "titolo": "Freddie Mercury: The Show Must Go On",
                 "descrizione": "L'ultimo capitolo della straordinaria vita di Freddie Mercury e il concerto tributo a Wembley, tra lo stigma della malattia e i racconti delle persone sieropositive."
+            },
+            {
+                "ora": "19:35",
+                "titolo": "The sicilian dream: Sogno siciliano",
+                "descrizione": "The Sicilian Dream è un viaggio tra realtà e sogno nella Sicilia di Dolce&Gabbana: un’immersione nella terra d’origine, tra mito, bellezza e ispirazione creativa."
+            },
+            {
+                "ora": "20:05",
+                "titolo": "In comune",
+                "descrizione": "Un viaggio unico attraverso l’Italia, alla scoperta dei suoi comuni, grandi e piccoli, veri custodi della storia e dell’identità del nostro paese."
+            },
+            {
+                "ora": "21:15",
+                "titolo": "Viva Tondelli - Uno Scrittore Delle Nostre Parti",
+                "descrizione": "Un racconto che ripercorre la vita e le opere di Pier Vittorio Tondelli: voce originale e innovativa, che pur nel respiro internazionale ha saputo narrare l’Emilia e la Romagna."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Documentaries",
         "categoria": "Documentari",
         "programmi": [
-            {
-                "ora": "07:15",
-                "titolo": "La caduta di Osama Bin Laden",
-                "descrizione": "Dopo gli attentati dell'11 settembre: la caccia al leader di al-Qaeda da parte della CIA e dei Navy SEAL, fino al blitz e alla morte di Osama Bin Laden."
-            },
-            {
-                "ora": "08:05",
-                "titolo": "9/11: Sopravvivere al terrore",
-                "descrizione": "Venticinque anni dagli attentati dell'11 settembre: le storie delle vittime e delle famiglie in un racconto unico e profondo."
-            },
             {
                 "ora": "09:45",
                 "titolo": "Elisabetta: La regina del secolo",
@@ -3985,19 +3975,24 @@
                 "ora": "19:30",
                 "titolo": "Abba: 50 anni di musica",
                 "descrizione": "Gli ABBA vincono l'Eurovision Song Contest nel '74 e conquistano le classifiche europee con 'Waterloo'. La band deve fare i conti con le proteste nel proprio Paese e con le emittenti radiofoniche britanniche."
+            },
+            {
+                "ora": "20:20",
+                "titolo": "Abba: 50 anni di musica",
+                "descrizione": "Gli ABBA faticano a sfondare in America. Il matrimonio tra Björn e Agnetha va in pezzi sotto la pressione delle continue speculazioni dei media. Ci si chiede se gli ABBA stiano per sciogliersi."
+            },
+            {
+                "ora": "21:15",
+                "titolo": "Giulio Cesare: L'ombra del potere",
+                "descrizione": "Cesare punta alla carica di console, la più alta nella Roma dell'epoca. Per riuscire nel suo intento, stringe alleanze pericolose, piega le regole, sfrutta il voto popolare e ricorre alle intimidazioni."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky Nature",
         "categoria": "Documentari",
         "programmi": [
-            {
-                "ora": "07:50",
-                "titolo": "Sotto i cieli selvaggi della Terra",
-                "descrizione": "Ep2 di 4 - Le meraviglie del Nord America tra aurore boreali, vortici polari e animali in fuga dai tornado."
-            },
             {
                 "ora": "08:50",
                 "titolo": "Hungry Games - Gli orsi dell'Alaska",
@@ -4052,24 +4047,19 @@
                 "ora": "18:30",
                 "titolo": "Predators",
                 "descrizione": "Ep2 di 5 Gli orsi polari - Ai confini con l'Artico, gli orsi polari della Baia di Hudson devono fare i conti con il surriscaldamento dei mari e la fame crescente."
+            },
+            {
+                "ora": "19:20",
+                "titolo": "Il leopardo delle nevi",
+                "descrizione": "Viaggiamo attraverso la selvaggia natura mongola alla ricerca di 'The Dude', il più grande leopardo delle nevi mai avvistato. Guardiamolo mentre affronta paesaggi ostili e molteplici sfide."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Discovery Channel",
         "categoria": "Documentari",
         "programmi": [
-            {
-                "ora": "07:40",
-                "titolo": "Dual Survival",
-                "descrizione": "Il veterano Dave e il naturalista Cody tornano ad affrontare i luoghi più ostili del pianeta per dimostrare le qualità necessarie per sopravvivere."
-            },
-            {
-                "ora": "08:30",
-                "titolo": "Dual Survival",
-                "descrizione": "Il veterano Dave e il naturalista Cody tornano ad affrontare i luoghi più ostili del pianeta per dimostrare le qualità necessarie per sopravvivere."
-            },
             {
                 "ora": "09:25",
                 "titolo": "Deadliest Catch",
@@ -4119,24 +4109,24 @@
                 "ora": "22:10",
                 "titolo": "Avventure impossibili con Josh Gates\",\"prima\":true,\"description\":\"Josh Gates gira il mondo per indagare sui misteri irrisolti più famosi.\",\"durata\":55,\"genre\":\"Documentario Reality\",\"category\":\"Serie TV\",\"image\":\"https://image.tmdb.org/t/p/w300/AkDqsh4sSvljOcz285OSKHuBoju.jpg\",\"episode_number\":8,\"ac\":[{\"n\":\"Josh Gates\",\"i\":\"a3FCAPDaOWi5C7PEKXDvgzKfWbK.jpg\",\"c\":\"Self - Host\",\"u\":\"t\"},{\"n\":\"Orson Mochizuki\",\"i\":\"2ssGtEMp1wjFSoQoWlGZ5QHvoN2.jpg\",\"c\":\"Honjo Shigenaga\",\"u\":\"t\"},{\"n\":\"Parker Schnabel\",\"i\":\"z4YY6RUtGLophQWLPawEjgEz2CI.jpg\",\"c\":\"Himself\",\"u\":\"t\"},{\"n\":\"Charles Coan\",\"i\":\"\",\"c\":\"Cotton Mather (uncredited)\",\"u\":\"t\"}],\"director\":\"ND\",\"bk\":\"https://image.tmdb.org/t/p/w780/9UIVlzVipr5tl7LKHmAi6ipJErM.jpg\",\"inizio\":\"2026-12-16T20:15:00.000Z\",\"fine\":\"2026-12-16T21:10:00.000Z\",\"rating\":\"4,05\",\"condividi\":\"$undefined\",\"year\":\"2015\",\"pr\":\"Stati Uniti\",\"tiEp\":null,\"primaSer\":true},{\"id\":\"YuOCQO8wvUXO\",\"title\":\"Avventure impossibili con Josh Gates",
                 "descrizione": "Josh Gates gira il mondo per indagare sui misteri irrisolti più famosi."
+            },
+            {
+                "ora": "23:05",
+                "titolo": "Misteri svelati con Josh Gates",
+                "descrizione": "Josh Gates fa un tuffo nel passato per rivelare nuovi scioccanti segreti nascosti riguardo i misteri più affascinanti del nostro mondo."
+            },
+            {
+                "ora": "00:05",
+                "titolo": "Come è fatto",
+                "descrizione": "Vi siete mai chiesti come vengano realizzati gli oggetti che utilizziamo nella vita di tutti i giorni? Come è fatto i poterà all'interno di fabbriche di tutto il mondo, nelle quali le tecnologie più avanzate riescono a trasformare le materie prime per dar vita agli oggetti di uso comune. Gli spettatori potranno soddisfare la loro curiosità e scoprire come sono fatte davvero tante cose: le telecamere passeranno sotto la lente di ingrandimento oggetti essenziali e di uso quotidiano e ci faranno scoprire come sono costruiti."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "History Channel",
         "categoria": "Documentari",
         "programmi": [
-            {
-                "ora": "07:15",
-                "titolo": "Grandi furti della Storia con...",
-                "descrizione": "S1 Ep7 di 8 Rapina blindata - ...Pierce Brosnan: Un dipendente di una societa' di portavalori usa la sua posizione per mettere a segno un colpo da piu' di 18 milioni di dollari."
-            },
-            {
-                "ora": "08:10",
-                "titolo": "Uncovered Rome",
-                "descrizione": "S1 Ep3 di 4 Altrove - Kyria e il suo padrone esplorano i luoghi fatali tra Sacrofano e Prima Porta, tra incontri inattesi e atmosfere sospese tra storia e leggenda."
-            },
             {
                 "ora": "08:40",
                 "titolo": "Putin contro l'occidente: ...",
@@ -4186,44 +4176,24 @@
                 "ora": "17:00",
                 "titolo": "World War II con Tom Hanks",
                 "descrizione": "S1 Ep13 di 20 Operazione Overlord - Lo sbarco in Normandia e' una delle piu' complesse operazioni militari della storia. Il D-Day e' il 6 giugno 1944."
+            },
+            {
+                "ora": "17:50",
+                "titolo": "World War II con Tom Hanks",
+                "descrizione": "S1 Ep14 di 20 La guerra in Asia - Tra bombardamenti e offensive, cruenti battaglie devastano ogni angolo del continente asiatico."
+            },
+            {
+                "ora": "18:40",
+                "titolo": "Enigmi Alieni",
+                "descrizione": "S17 Ep16 di 20 Avvistamenti in Gran Bretagna - Da sempre la Gran Bretagna e' un luogo ricco di misteri. Possibile che nel corso dei secoli quest'isola sia stata meta di visitatori extraterrestri?"
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     },
     {
         "canale": "Sky TG 24",
         "categoria": "News",
         "programmi": [
-            {
-                "ora": "07:30",
-                "titolo": "TG24 Buongiorno",
-                "descrizione": "Le notizie in primo piano, dall'Italia e dal mondo. Approfondimenti, giornali, web, meteo, traffico: tutto live."
-            },
-            {
-                "ora": "08:00",
-                "titolo": "TG24 Buongiorno",
-                "descrizione": "Le notizie in primo piano, dall'Italia e dal mondo. Approfondimenti, giornali, web, meteo, traffico: tutto live."
-            },
-            {
-                "ora": "08:20",
-                "titolo": "Sky Meteo24",
-                "descrizione": "Previsioni meteo dettagliate e sempre aggiornate 24 ore al giorno. Le previsioni regionali, nazionali ed internazionali."
-            },
-            {
-                "ora": "08:30",
-                "titolo": "TG24 Buongiorno",
-                "descrizione": "Le notizie in primo piano, dall'Italia e dal mondo. Approfondimenti, giornali, web, meteo, traffico: tutto live."
-            },
-            {
-                "ora": "09:00",
-                "titolo": "TG24 Buongiorno",
-                "descrizione": "Le notizie in primo piano, dall'Italia e dal mondo. Approfondimenti, giornali, web, meteo, traffico: tutto live."
-            },
-            {
-                "ora": "09:20",
-                "titolo": "Extra Time",
-                "descrizione": "Telegiornale."
-            },
             {
                 "ora": "09:30",
                 "titolo": "Start",
@@ -4253,8 +4223,38 @@
                 "ora": "11:25",
                 "titolo": "TG24 Preview",
                 "descrizione": "TG24 Preview"
+            },
+            {
+                "ora": "11:30",
+                "titolo": "TG24 Business",
+                "descrizione": "Il nuovo appuntamento quotidiano per approfondire i temi della attualità finanziaria ed economica, italiana e internazionale, con focus mercati, protagonisti e storie. In studio Mariangela Pira."
+            },
+            {
+                "ora": "12:00",
+                "titolo": "Il TG di Mezzogiorno",
+                "descrizione": "Telegiornale in diretta. La domanda del giorno, lo Sport, il Meteo."
+            },
+            {
+                "ora": "12:30",
+                "titolo": "TG24 mezz'ora",
+                "descrizione": "Telegiornale in diretta. I giornali di oggi, lo Sport, il Meteo."
+            },
+            {
+                "ora": "12:55",
+                "titolo": "TG24 Preview",
+                "descrizione": "TG24 Preview"
+            },
+            {
+                "ora": "13:00",
+                "titolo": "Ore 13",
+                "descrizione": "Telegiornale in diretta. Le notizie della giornata raccontate con collegamenti live e approfondimenti. Con una finestra aperta su quello che funziona e su quello che non funziona nel nostro Paese. E, sempre, il fatto principale del giorno analizzato e commentato da un esperto."
+            },
+            {
+                "ora": "13:30",
+                "titolo": "Ore 13",
+                "descrizione": "Telegiornale in diretta. Le notizie della giornata raccontate con collegamenti live e approfondimenti. Con una finestra aperta su quello che funziona e su quello che non funziona nel nostro Paese. E, sempre, il fatto principale del giorno analizzato e commentato da un esperto."
             }
         ],
-        "aggiornato": "06:58"
+        "aggiornato": "08:48"
     }
 ]
